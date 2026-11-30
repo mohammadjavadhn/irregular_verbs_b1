@@ -1,0 +1,4077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Irregular Verbs B1 — By Teacher Hassani-Nejad</title>
+  <style>
+    /* =====================================================================
+       DESIGN SYSTEM: SPEAKOUT 3RD EDITION B1 ROSE & LIGHT PINK
+       100% Offline-Ready — Zero External Dependencies
+    ===================================================================== */
+    :root {
+      --bg: #fdf4f7;
+      --surface: #ffffff;
+      --surface-soft: #fceaf0;
+      --surface-pill: #f9dce6;
+      --border: #f2c6d6;
+      --border-soft: #f8dce6;
+      --text: #24141c;
+      --text-secondary: #543946;
+      --text-muted: #826372;
+      --accent: #c81e6a;
+      --accent-bright: #ec4899;
+      --accent-dark: #9d174d;
+      --accent-soft: #fce7f3;
+      --accent-soft-2: #fbcfe8;
+      --accent-glow: rgba(200, 30, 106, 0.28);
+      --star: #f59e0b;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --sticky-bg: rgba(253, 244, 247, 0.96);
+      --shadow-card: 0 2px 6px rgba(36, 20, 28, 0.05);
+      --shadow-float: 0 10px 28px rgba(36, 20, 28, 0.16);
+
+      /* Color-Coded Pattern Badges (Light) */
+      --pat-aaa-bg: #d1fae5; --pat-aaa-fg: #065f46;
+      --pat-abb-bg: #dbeafe; --pat-abb-fg: #1e40af;
+      --pat-aba-bg: #fef3c7; --pat-aba-fg: #92400e;
+      --pat-abc-bg: #fce7f3; --pat-abc-fg: #9d174d;
+
+      /* Dynamic Verb Text Size (17px default, 20px in A+ Large Text mode) */
+      --verb-size: 17px;
+      --verb-size-long: 15px;
+      --ipa-size: 13px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #171115;
+      --surface: #231a20;
+      --surface-soft: #2d2129;
+      --surface-pill: #362731;
+      --border: #4c3543;
+      --border-soft: #3b2934;
+      --text: #fdf2f6;
+      --text-secondary: #e5cdd7;
+      --text-muted: #b291a1;
+      --accent: #f472b6;
+      --accent-bright: #f9a8d4;
+      --accent-dark: #ec4899;
+      --accent-soft: rgba(244, 114, 182, 0.16);
+      --accent-soft-2: rgba(244, 114, 182, 0.30);
+      --accent-glow: rgba(244, 114, 182, 0.36);
+      --star: #fbbf24;
+      --success: #4ade80;
+      --success-bg: rgba(34, 197, 94, 0.18);
+      --danger: #f87171;
+      --danger-bg: rgba(239, 68, 68, 0.18);
+      --sticky-bg: rgba(23, 17, 21, 0.96);
+      --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.35);
+      --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.65);
+
+      /* Color-Coded Pattern Badges (Dark) */
+      --pat-aaa-bg: rgba(16, 185, 129, 0.22); --pat-aaa-fg: #6ee7b7;
+      --pat-abb-bg: rgba(59, 130, 246, 0.22); --pat-abb-fg: #93c5fd;
+      --pat-aba-bg: rgba(245, 158, 11, 0.22); --pat-aba-fg: #fcd34d;
+      --pat-abc-bg: rgba(244, 114, 182, 0.22); --pat-abc-fg: #f9a8d4;
+    }
+
+    body.large-text {
+      --verb-size: 20px;
+      --verb-size-long: 17px;
+      --ipa-size: 14px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    button, input {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+      padding: 0;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding-left: 12px;
+      padding-right: 12px;
+    }
+
+    .ico {
+      width: 15px;
+      height: 15px;
+      display: inline-block;
+      vertical-align: middle;
+      flex-shrink: 0;
+    }
+    .ico-sm { width: 13px; height: 13px; }
+    .ico-lg { width: 18px; height: 18px; }
+
+    /* =====================================================================
+       1. TOP BRAND BANNER (ROSE GRADIENT + STREAK + MASTERY PROGRESS)
+    ===================================================================== */
+    .brand-banner {
+      padding: 12px 0 10px;
+      background: linear-gradient(180deg, var(--accent-soft) 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--accent-bright), var(--accent-dark));
+      color: #fff;
+      font-size: 15px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px var(--accent-glow);
+    }
+
+    [data-theme="dark"] .brand-logo {
+      color: #171115;
+    }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      margin: 2px 0 0;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .top-icon-btn {
+      height: 38px;
+      min-width: 38px;
+      padding: 0 11px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      color: var(--text);
+      font-size: 15px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.1s, border-color 0.15s, background 0.15s;
+    }
+
+    .top-icon-btn:active {
+      transform: scale(0.95);
+    }
+
+    .top-icon-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-dark);
+    }
+
+    [data-theme="dark"] .top-icon-btn.active {
+      color: var(--accent);
+    }
+
+    /* Streak & Mastery Progress Strip */
+    .stats-strip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+      padding: 8px 10px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      box-shadow: var(--shadow-card);
+    }
+
+    .streak-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    [data-theme="dark"] .streak-pill {
+      color: var(--accent);
+    }
+
+    .mastery-wrap {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mastery-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--text-secondary);
+    }
+
+    .mastery-pct {
+      color: var(--accent-dark);
+    }
+
+    [data-theme="dark"] .mastery-pct {
+      color: var(--accent);
+    }
+
+    .mastery-track {
+      width: 100%;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--surface-pill);
+      overflow: hidden;
+    }
+
+    .mastery-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent-bright), var(--accent-dark));
+      transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* =====================================================================
+       2. COMPACT STICKY CONTROL BAR (SMART AUTO-HIDE ON SCROLL DOWN)
+    ===================================================================== */
+    .sticky-controls {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--sticky-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1.5px solid var(--border);
+      padding: 8px 0 6px;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .sticky-controls.nav-hidden {
+      transform: translateY(-102%);
+    }
+
+    .sticky-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .ctrl-row-1 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .accent-seg {
+      display: inline-flex;
+      background: var(--surface-pill);
+      border: 1.5px solid var(--border);
+      border-radius: 11px;
+      padding: 2px;
+      height: 38px;
+      flex-shrink: 0;
+    }
+
+    .accent-btn {
+      padding: 0 11px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .accent-btn.active {
+      background: var(--surface);
+      color: var(--accent-dark);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    [data-theme="dark"] .accent-btn.active {
+      color: var(--accent);
+    }
+
+    .ctrl-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .pill-btn {
+      height: 38px;
+      padding: 0 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      white-space: nowrap;
+      transition: transform 0.1s, background 0.15s, border-color 0.15s;
+    }
+
+    .pill-btn:active {
+      transform: scale(0.95);
+    }
+
+    .pill-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-dark);
+    }
+
+    [data-theme="dark"] .pill-btn.active {
+      color: var(--accent);
+    }
+
+    .pill-btn.quiz-cta {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 2px 6px var(--accent-glow);
+    }
+
+    [data-theme="dark"] .pill-btn.quiz-cta {
+      color: #171115;
+    }
+
+    .search-wrap {
+      position: relative;
+      width: 100%;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 11px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 38px;
+      padding: 0 36px 0 34px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      font-size: 16px;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .search-input::placeholder {
+      color: var(--text-muted);
+      font-size: 14.5px;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-glow);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 4px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .search-clear.visible {
+      display: flex;
+    }
+
+    .tools-strip {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 1px 0 2px;
+    }
+
+    .tool-chip {
+      flex-shrink: 0;
+      height: 32px;
+      padding: 0 11px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      background: var(--surface-pill);
+      border: 1.5px solid var(--border);
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+
+    .tool-chip.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    [data-theme="dark"] .tool-chip.active {
+      color: #171115;
+    }
+
+    .tool-chip.toggle-chip {
+      background: var(--surface);
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .tool-chip.toggle-chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-dark);
+    }
+
+    [data-theme="dark"] .tool-chip.toggle-chip.active {
+      color: var(--accent);
+    }
+
+    .strip-divider {
+      width: 1.5px;
+      height: 18px;
+      background: var(--border);
+      flex-shrink: 0;
+      margin: 0 2px;
+    }
+
+    /* =====================================================================
+       3. SCROLLABLE A–Z QUICK-JUMP STRIP
+    ===================================================================== */
+    .az-section {
+      padding: 8px 0 4px;
+    }
+
+    .az-strip {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      overflow-x: auto;
+      padding: 2px 0;
+    }
+
+    .az-pill {
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      font-size: 14px;
+      font-weight: 800;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.12s, color 0.12s, border-color 0.12s, transform 0.1s;
+    }
+
+    .az-pill:active,
+    .az-pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      transform: scale(0.95);
+    }
+
+    [data-theme="dark"] .az-pill:active,
+    [data-theme="dark"] .az-pill.active {
+      color: #171115;
+    }
+
+    /* =====================================================================
+       4. STUDY BANNERS & FULL-WIDTH HIGH-READABILITY VERB CARDS
+    ===================================================================== */
+    .main-content {
+      padding: 6px 0 96px;
+    }
+
+    .notice-box {
+      display: none;
+      margin-bottom: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1.5px solid var(--accent);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .notice-box.visible { display: block; }
+
+    .hide-banner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+      padding: 9px 12px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1.5px solid var(--accent);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .hide-banner.visible { display: flex; }
+
+    .hide-reset-btn {
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--accent);
+      color: var(--accent-dark);
+      font-size: 12.5px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    [data-theme="dark"] .hide-reset-btn {
+      color: var(--accent);
+    }
+
+    .verb-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .verb-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 15px;
+      padding: 10px;
+      box-shadow: var(--shadow-card);
+      transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+    }
+
+    .verb-card.is-mastered {
+      border-color: rgba(21, 128, 61, 0.38);
+      background: linear-gradient(180deg, rgba(220, 252, 231, 0.28) 0%, var(--surface) 46%);
+    }
+
+    [data-theme="dark"] .verb-card.is-mastered {
+      border-color: rgba(74, 222, 128, 0.35);
+      background: linear-gradient(180deg, rgba(34, 197, 94, 0.1) 0%, var(--surface) 46%);
+    }
+
+    .verb-card.auto-active {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-glow);
+    }
+
+    .forms-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .form-btn {
+      min-height: 64px;
+      padding: 8px 6px;
+      border-radius: 11px;
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 3px;
+      width: 100%;
+      transition: background 0.14s, border-color 0.14s, transform 0.08s, box-shadow 0.14s;
+    }
+
+    .form-btn:active {
+      transform: scale(0.97);
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+
+    .form-btn.speaking {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2.5px var(--accent-glow);
+      animation: speakPulse 0.65s ease-in-out infinite;
+    }
+
+    @keyframes speakPulse {
+      0%, 100% { box-shadow: 0 0 0 2px var(--accent-glow); }
+      50% { box-shadow: 0 0 0 4.5px var(--accent-glow); }
+    }
+
+    .form-top-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      line-height: 1;
+    }
+
+    .form-label {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      line-height: 1;
+    }
+
+    .form-spk {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      opacity: 0.72;
+      line-height: 1;
+    }
+
+    .form-btn.speaking .form-spk {
+      opacity: 1;
+      color: var(--accent-dark);
+    }
+
+    [data-theme="dark"] .form-btn.speaking .form-spk {
+      color: var(--accent);
+    }
+
+    /* Animated 3-Bar Sound Wave Equalizer */
+    .wave-bars {
+      display: none;
+      align-items: flex-end;
+      gap: 2px;
+      height: 12px;
+    }
+
+    .wave-bars i {
+      display: block;
+      width: 2.5px;
+      height: 4px;
+      border-radius: 2px;
+      background: currentColor;
+      animation: eqBounce 0.55s ease-in-out infinite alternate;
+    }
+    .wave-bars i:nth-child(2) { animation-delay: 0.16s; }
+    .wave-bars i:nth-child(3) { animation-delay: 0.32s; }
+
+    @keyframes eqBounce {
+      0% { height: 3px; }
+      100% { height: 12px; }
+    }
+
+    .form-btn.speaking .spk-static,
+    .example-item.speaking .spk-static {
+      display: none;
+    }
+
+    .form-btn.speaking .wave-bars,
+    .example-item.speaking .wave-bars {
+      display: inline-flex;
+    }
+
+    .form-word {
+      font-size: var(--verb-size);
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.18;
+      word-break: keep-all;
+      overflow-wrap: normal;
+    }
+
+    .form-word.long-word {
+      font-size: var(--verb-size-long);
+    }
+
+    .form-word .slash-stack {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      line-height: 1.12;
+    }
+
+    .form-word .slash-sep {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      line-height: 0.85;
+    }
+
+    .form-ipa {
+      display: none;
+      font-size: var(--ipa-size);
+      font-weight: 500;
+      color: var(--text-secondary);
+      line-height: 1.2;
+      margin-top: 1px;
+      word-break: break-word;
+    }
+
+    body.show-ipa .form-ipa {
+      display: block;
+    }
+
+    .reveal-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px 8px;
+      border-radius: 8px;
+      border: 1.5px dashed var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    [data-theme="dark"] .reveal-pill {
+      color: var(--accent);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-soft);
+      flex-wrap: wrap;
+    }
+
+    .card-header-left,
+    .card-header-right {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .verb-num {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--text-muted);
+      min-width: 22px;
+    }
+
+    .play-all-btn {
+      height: 32px;
+      padding: 0 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1.5px solid var(--accent-soft-2);
+      color: var(--accent-dark);
+      font-size: 12.5px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: background 0.14s, transform 0.08s, border-color 0.14s;
+    }
+
+    [data-theme="dark"] .play-all-btn {
+      color: var(--accent);
+    }
+
+    .play-all-btn:active {
+      transform: scale(0.96);
+    }
+
+    .play-all-btn.speaking {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    [data-theme="dark"] .play-all-btn.speaking {
+      color: #171115;
+    }
+
+    .pat-badge {
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 3px 7px;
+      border-radius: 7px;
+      background: var(--surface-pill);
+      color: var(--text-secondary);
+      letter-spacing: 0.04em;
+    }
+    .pat-badge.pat-AAA { background: var(--pat-aaa-bg); color: var(--pat-aaa-fg); }
+    .pat-badge.pat-ABB { background: var(--pat-abb-bg); color: var(--pat-abb-fg); }
+    .pat-badge.pat-ABA { background: var(--pat-aba-bg); color: var(--pat-aba-fg); }
+    .pat-badge.pat-ABC { background: var(--pat-abc-bg); color: var(--pat-abc-fg); }
+
+    .compare-btn {
+      height: 32px;
+      padding: 0 8px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 11px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      transition: all 0.14s;
+    }
+
+    .compare-btn:active { transform: scale(0.95); }
+    .compare-btn.speaking {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    [data-theme="dark"] .compare-btn.speaking { color: #171115; }
+
+    .util-btn {
+      height: 32px;
+      min-width: 32px;
+      padding: 0 8px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border-soft);
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      transition: background 0.14s, border-color 0.14s, color 0.14s, transform 0.08s;
+    }
+
+    .util-btn:active {
+      transform: scale(0.94);
+    }
+
+    .util-btn.star-btn,
+    .util-btn.master-btn {
+      padding: 0;
+      width: 32px;
+    }
+
+    .util-btn.star-btn.starred {
+      background: rgba(245, 158, 11, 0.16);
+      border-color: var(--star);
+      color: var(--star);
+    }
+
+    .util-btn.master-btn.mastered {
+      background: var(--success-bg);
+      border-color: var(--success);
+      color: var(--success);
+    }
+
+    .ex-toggle-btn {
+      height: 32px;
+      padding: 0 9px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      transition: background 0.14s, border-color 0.14s, color 0.14s, transform 0.08s;
+    }
+
+    .ex-toggle-btn:active {
+      transform: scale(0.96);
+    }
+
+    .ex-toggle-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-dark);
+    }
+
+    [data-theme="dark"] .ex-toggle-btn.active {
+      color: var(--accent);
+    }
+
+    /* SMOOTH ANIMATED COLLAPSIBLE EXAMPLES DRAWER */
+    .example-collapse {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.24s cubic-bezier(0.22, 1, 0.36, 1), margin-top 0.24s ease;
+      margin-top: 0;
+    }
+
+    .verb-card.ex-open .example-collapse,
+    body.show-all-examples .example-collapse {
+      grid-template-rows: 1fr;
+      margin-top: 8px;
+    }
+
+    .example-collapse-inner {
+      overflow: hidden;
+    }
+
+    .example-box {
+      padding: 8px;
+      border-radius: 11px;
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .example-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 0 2px 2px;
+    }
+
+    .example-header-title {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .play-ex-btn {
+      height: 28px;
+      padding: 0 10px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--accent-dark);
+      font-size: 12px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: background 0.14s, border-color 0.14s, transform 0.08s;
+    }
+
+    [data-theme="dark"] .play-ex-btn {
+      color: var(--accent);
+    }
+
+    .play-ex-btn:active {
+      transform: scale(0.96);
+    }
+
+    .play-ex-btn.speaking {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    [data-theme="dark"] .play-ex-btn.speaking {
+      color: #171115;
+    }
+
+    .example-item {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 9px;
+      background: var(--surface);
+      border: 1.5px solid var(--border-soft);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      text-align: left;
+      transition: background 0.14s, border-color 0.14s, transform 0.08s;
+    }
+
+    .example-item:active {
+      transform: scale(0.99);
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+
+    .example-item.speaking {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px var(--accent-glow);
+    }
+
+    .example-item-body {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .example-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: var(--surface-pill);
+      color: var(--text-muted);
+    }
+
+    .example-sentence {
+      font-size: 14.5px;
+      line-height: 1.4;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .example-sentence strong.ex-hl {
+      color: var(--accent-dark);
+      font-weight: 800;
+      text-decoration: underline;
+      text-decoration-color: var(--accent-soft-2);
+      text-underline-offset: 3px;
+    }
+
+    [data-theme="dark"] .example-sentence strong.ex-hl {
+      color: var(--accent);
+    }
+
+    .example-spk {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border-soft);
+      color: var(--accent-dark);
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    [data-theme="dark"] .example-spk {
+      color: var(--accent);
+    }
+
+    .example-item.speaking .example-spk {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    [data-theme="dark"] .example-item.speaking .example-spk {
+      color: #171115;
+    }
+
+    .empty-state {
+      display: none;
+      text-align: center;
+      padding: 40px 16px;
+      color: var(--text-muted);
+      font-size: 15px;
+      font-weight: 600;
+      background: var(--surface);
+      border: 1.5px dashed var(--border);
+      border-radius: 14px;
+    }
+    .empty-state.visible { display: block; }
+
+    .app-footer {
+      text-align: center;
+      padding: 22px 12px 16px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .app-footer strong {
+      color: var(--accent-dark);
+      font-weight: 800;
+    }
+    [data-theme="dark"] .app-footer strong {
+      color: var(--accent);
+    }
+
+    /* =====================================================================
+       5. FLOATING LISTEN & REPEAT (AUTO-PLAY) BAR
+    ===================================================================== */
+    .autoplay-bar {
+      position: fixed;
+      left: 50%;
+      bottom: 12px;
+      transform: translateX(-50%) translateY(130%);
+      width: calc(100% - 20px);
+      max-width: 560px;
+      z-index: 50;
+      background: var(--surface);
+      border: 2px solid var(--accent);
+      border-radius: 16px;
+      box-shadow: var(--shadow-float);
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: transform 0.24s ease;
+    }
+
+    .autoplay-bar.visible {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .ap-info {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .ap-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .ap-sub {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .ap-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .ap-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--surface-pill);
+      border: 1.5px solid var(--border);
+      color: var(--text);
+      font-size: 15px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ap-btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    [data-theme="dark"] .ap-btn.primary {
+      color: #171115;
+    }
+
+    /* FLOATING BACK-TO-TOP BUTTON */
+    .back-to-top {
+      position: fixed;
+      right: 16px;
+      bottom: 20px;
+      z-index: 45;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: var(--shadow-float);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(16px) scale(0.9);
+      transition: opacity 0.2s, transform 0.22s;
+    }
+
+    [data-theme="dark"] .back-to-top {
+      color: #171115;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0) scale(1);
+    }
+
+    .back-to-top:active {
+      transform: scale(0.92);
+    }
+
+    /* =====================================================================
+       6. QUICK 10-VERB CHALLENGE MODAL & 3D FLASHCARD MODAL
+    ===================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 460px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      box-shadow: var(--shadow-float);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid var(--border-soft);
+    }
+
+    .modal-title {
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--surface-pill);
+      color: var(--text);
+      font-size: 17px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .quiz-top-toggles {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .mini-seg {
+      display: inline-flex;
+      background: var(--surface-pill);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 2px;
+      height: 36px;
+    }
+
+    .mini-seg-btn {
+      padding: 0 10px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--text-secondary);
+    }
+
+    .mini-seg-btn.active {
+      background: var(--surface);
+      color: var(--accent-dark);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    [data-theme="dark"] .mini-seg-btn.active {
+      color: var(--accent);
+    }
+
+    .quiz-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .quiz-progress {
+      width: 100%;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--surface-pill);
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+
+    .quiz-progress-fill {
+      height: 100%;
+      background: var(--accent);
+      transition: width 0.25s ease;
+    }
+
+    .quiz-prompt {
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 12px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .quiz-prompt-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .quiz-base-word {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .choice-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .choice-btn {
+      width: 100%;
+      min-height: 48px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-soft);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-align: center;
+      transition: all 0.14s;
+    }
+
+    .choice-btn:active {
+      transform: scale(0.98);
+    }
+
+    .choice-btn.correct {
+      border-color: var(--success);
+      background: var(--success-bg);
+      color: var(--success);
+    }
+
+    .choice-btn.wrong {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+      color: var(--danger);
+    }
+
+    .choice-arrow {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .type-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .type-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .type-input {
+      width: 100%;
+      height: 44px;
+      padding: 0 12px;
+      border-radius: 11px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-soft);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      outline: none;
+    }
+
+    .type-input:focus {
+      border-color: var(--accent);
+      background: var(--surface);
+      box-shadow: 0 0 0 3px var(--accent-glow);
+    }
+
+    .type-input.correct {
+      border-color: var(--success);
+      background: var(--success-bg);
+    }
+
+    .type-input.wrong {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+    }
+
+    .quiz-feedback {
+      display: none;
+      padding: 10px 12px;
+      border-radius: 11px;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+    .quiz-feedback.visible { display: block; }
+    .quiz-feedback.ok { background: var(--success-bg); color: var(--success); }
+    .quiz-feedback.err { background: var(--danger-bg); color: var(--danger); }
+
+    .btn-primary-full {
+      width: 100%;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      box-shadow: 0 3px 10px var(--accent-glow);
+    }
+
+    [data-theme="dark"] .btn-primary-full {
+      color: #171115;
+    }
+
+    .btn-primary-full:active {
+      transform: scale(0.98);
+    }
+
+    .summary-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      max-height: 240px;
+      overflow-y: auto;
+      margin-bottom: 12px;
+    }
+
+    .summary-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border-soft);
+      font-size: 14px;
+    }
+
+    .best-score-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-size: 11.5px;
+      font-weight: 800;
+    }
+    [data-theme="dark"] .best-score-badge { color: var(--accent); }
+
+    /* 3D FLASHCARD FLIP MODE */
+    .fc-scene {
+      width: 100%;
+      perspective: 1000px;
+      margin: 4px 0 6px;
+    }
+
+    .fc-card {
+      position: relative;
+      width: 100%;
+      min-height: 230px;
+      transform-style: preserve-3d;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+
+    .fc-card.flipped {
+      transform: rotateY(180deg);
+    }
+
+    .fc-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 16px;
+      background: var(--surface-soft);
+      border: 2px solid var(--border);
+      padding: 18px 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 10px;
+    }
+
+    .fc-back {
+      transform: rotateY(180deg);
+      border-color: var(--accent);
+      background: linear-gradient(180deg, var(--accent-soft) 0%, var(--surface) 100%);
+    }
+
+    .fc-tap-hint {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .fc-forms-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      width: 100%;
+    }
+
+    .fc-form-box {
+      padding: 10px 8px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+    }
+
+    .fc-form-box .fc-lbl {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .fc-form-box .fc-val {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .fc-form-box .fc-ipa {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .fc-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .fc-btn-practice {
+      height: 44px;
+      border-radius: 12px;
+      background: var(--danger-bg);
+      color: var(--danger);
+      border: 1.5px solid var(--danger);
+      font-size: 14px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+    }
+
+    .fc-btn-gotit {
+      height: 44px;
+      border-radius: 12px;
+      background: var(--success-bg);
+      color: var(--success);
+      border: 1.5px solid var(--success);
+      font-size: 14px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+    }
+
+    /* CONFETTI CELEBRATION OVERLAY */
+    .confetti-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 90;
+      overflow: hidden;
+    }
+
+    .confetti-piece {
+      position: absolute;
+      width: 9px;
+      height: 9px;
+      border-radius: 2px;
+      opacity: 0.95;
+      animation: confettiFall 1.5s cubic-bezier(0.2, 0.6, 0.4, 1) forwards;
+    }
+
+    @keyframes confettiFall {
+      0% { transform: translate(0, 0) rotate(0deg) scale(1); opacity: 1; }
+      100% { transform: translate(var(--tx), var(--ty)) rotate(var(--rot)) scale(0.7); opacity: 0; }
+    }
+
+    @media (max-width: 360px) {
+      .container { padding-left: 8px; padding-right: 8px; }
+      .verb-card { padding: 8px; }
+      .forms-grid { gap: 4px; }
+      .form-btn { padding: 7px 3px; }
+      :root { --verb-size: 16px; --verb-size-long: 13.5px; }
+      body.large-text { --verb-size: 18.5px; --verb-size-long: 15.5px; }
+      .accent-btn { padding: 0 8px; font-size: 12.5px; }
+      .pill-btn { padding: 0 9px; font-size: 12.5px; }
+      .play-all-btn { padding: 0 9px; font-size: 12px; }
+      .ex-toggle-btn { padding: 0 8px; font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. TOP BRAND BANNER -->
+  <header class="brand-banner">
+    <div class="container">
+      <div class="brand-row">
+        <div class="brand-left">
+          <div class="brand-logo" aria-hidden="true">B1</div>
+          <div class="brand-text">
+            <h1 class="brand-title">Irregular Verb Table</h1>
+            <p class="brand-sub">Speakout B1 &bull; By Teacher Hassani-Nejad</p>
+          </div>
+        </div>
+        <div class="brand-actions">
+          <button id="btn-textsize" class="top-icon-btn" type="button" title="Toggle Large Text" aria-label="Toggle Large Text">A</button>
+          <button id="btn-theme" class="top-icon-btn" type="button" title="Toggle Dark Mode" aria-label="Toggle Dark Mode"></button>
+        </div>
+      </div>
+
+      <!-- Daily Streak & Mastery Progress Bar -->
+      <div class="stats-strip" aria-label="Study progress">
+        <div id="streak-pill" class="streak-pill" title="Daily practice streak"></div>
+        <div class="mastery-wrap">
+          <div class="mastery-top">
+            <span id="mastery-label">0 / 77 Mastered</span>
+            <span id="mastery-pct" class="mastery-pct">0%</span>
+          </div>
+          <div class="mastery-track">
+            <div id="mastery-fill" class="mastery-fill"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. COMPACT STICKY CONTROL BAR -->
+  <div class="sticky-controls" id="sticky-controls">
+    <div class="container">
+      <div class="sticky-stack">
+        <div class="ctrl-row-1">
+          <div class="accent-seg" role="group" aria-label="Select Accent">
+            <button id="btn-uk" class="accent-btn active" type="button">🇬🇧 UK</button>
+            <button id="btn-us" class="accent-btn" type="button">🇺🇸 US</button>
+          </div>
+          <div class="ctrl-right">
+            <button id="btn-speed" class="pill-btn" type="button" title="Toggle Playback Speed">1.0x</button>
+            <button id="btn-flashcards" class="pill-btn" type="button" title="3D Flashcards">Cards</button>
+            <button id="btn-quiz" class="pill-btn quiz-cta" type="button">Quiz 10</button>
+          </div>
+        </div>
+
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5" stroke-linecap="round"></path>
+          </svg>
+          <input id="search-input" class="search-input" type="text" placeholder="Search any verb form..." autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Search irregular verbs">
+          <button id="search-clear" class="search-clear" type="button" aria-label="Clear search">×</button>
+        </div>
+
+        <div class="tools-strip no-scrollbar" id="tools-strip">
+          <button class="tool-chip active" data-filter="ALL" type="button">All (77)</button>
+          <button class="tool-chip" data-filter="LEARN" id="chip-learn" type="button">Still Learning (77)</button>
+          <button class="tool-chip" data-filter="STAR" id="chip-star" type="button">★ Starred (0)</button>
+          <button class="tool-chip" data-filter="AAA" type="button">AAA (8)</button>
+          <button class="tool-chip" data-filter="ABB" type="button">ABB (36)</button>
+          <button class="tool-chip" data-filter="ABA" type="button">ABA (3)</button>
+          <button class="tool-chip" data-filter="ABC" type="button">ABC (30)</button>
+          <span class="strip-divider" aria-hidden="true"></span>
+          <button id="btn-examples" class="tool-chip toggle-chip" type="button">All Examples: OFF</button>
+          <button id="btn-ipa" class="tool-chip toggle-chip" type="button">IPA</button>
+          <button id="btn-hide" class="tool-chip toggle-chip" type="button">Hide/Reveal</button>
+          <button id="btn-auto" class="tool-chip toggle-chip" type="button">Auto-Play</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. SCROLLABLE A–Z QUICK-JUMP STRIP -->
+  <nav class="az-section" aria-label="Jump to letter">
+    <div class="container">
+      <div class="az-strip no-scrollbar" id="az-strip"></div>
+    </div>
+  </nav>
+
+  <!-- 4. MAIN VERB LIST -->
+  <main class="main-content">
+    <div class="container">
+      <div id="tts-notice" class="notice-box">
+        Audio playback is not supported in this browser. Open this page in Safari (iOS) or Chrome (Android) to listen to British and American pronunciation.
+      </div>
+
+      <div id="hide-banner" class="hide-banner">
+        <span>Hide/Reveal Mode: Tap any hidden cell to show &amp; listen.</span>
+        <button id="btn-hide-reset" class="hide-reset-btn" type="button">Hide All</button>
+      </div>
+
+      <div id="verb-list" class="verb-list"></div>
+
+      <div id="empty-state" class="empty-state">
+        No verbs match your filter. Try clearing your search or switching tabs.
+      </div>
+
+      <footer class="app-footer">
+        Speakout 3rd Edition B1 Irregular Verb Table (77 Verbs)<br>
+        <strong>By Teacher Hassani-Nejad</strong>
+      </footer>
+    </div>
+  </main>
+
+  <!-- 5. FLOATING LISTEN & REPEAT (AUTO-PLAY) BAR -->
+  <div id="autoplay-bar" class="autoplay-bar" aria-live="polite">
+    <div class="ap-info">
+      <div id="ap-title" class="ap-title">Listen &amp; Repeat</div>
+      <div id="ap-sub" class="ap-sub">Shadowing mode</div>
+    </div>
+    <div class="ap-controls">
+      <button id="ap-pause" class="ap-btn primary" type="button" title="Pause or Resume" aria-label="Pause or Resume"></button>
+      <button id="ap-next" class="ap-btn" type="button" title="Next Verb" aria-label="Next Verb"></button>
+      <button id="ap-stop" class="ap-btn" type="button" title="Stop Auto-Play" aria-label="Stop Auto-Play"></button>
+    </div>
+  </div>
+
+  <!-- FLOATING BACK-TO-TOP BUTTON -->
+  <button id="btn-top" class="back-to-top" type="button" title="Back to top" aria-label="Back to top">
+    <svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- CONFETTI LAYER -->
+  <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+
+  <!-- 6. QUICK 10-VERB CHALLENGE MODAL -->
+  <div id="quiz-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quiz-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <div id="quiz-title" class="modal-title">Quick 10-Verb Challenge</div>
+          <span id="quiz-best-badge" class="best-score-badge" style="display:none;"></span>
+        </div>
+        <button id="quiz-close" class="modal-close" type="button" aria-label="Close quiz"></button>
+      </div>
+
+      <div class="quiz-top-toggles">
+        <div class="mini-seg" role="group" aria-label="Quiz word pool">
+          <button id="qsrc-all" class="mini-seg-btn active" type="button">All (77)</button>
+          <button id="qsrc-star" class="mini-seg-btn" type="button">★ Starred</button>
+        </div>
+        <div class="mini-seg" role="group" aria-label="Quiz mode">
+          <button id="qmode-choice" class="mini-seg-btn active" type="button">Choice</button>
+          <button id="qmode-type" class="mini-seg-btn" type="button">Type</button>
+          <button id="qmode-hear" class="mini-seg-btn" type="button">Hear &amp; Spell</button>
+        </div>
+      </div>
+
+      <div id="quiz-body"></div>
+    </div>
+  </div>
+
+  <!-- 7. 3D FLASHCARD FLIP MODAL -->
+  <div id="fc-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="fc-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div id="fc-title" class="modal-title">3D Flashcards</div>
+        <button id="fc-close" class="modal-close" type="button" aria-label="Close flashcards"></button>
+      </div>
+
+      <div class="quiz-top-toggles">
+        <div class="mini-seg" role="group" aria-label="Flashcard deck">
+          <button id="fc-pool-learn" class="mini-seg-btn active" type="button">Still Learning</button>
+          <button id="fc-pool-all" class="mini-seg-btn" type="button">All (77)</button>
+          <button id="fc-pool-star" class="mini-seg-btn" type="button">★ Starred</button>
+        </div>
+      </div>
+
+      <div id="fc-body"></div>
+    </div>
+  </div>
+
+  <script>
+    /* =====================================================================
+       COMPLETE DATASET — ALL 77 SPEAKOUT 3RD EDITION B1 IRREGULAR VERBS
+       Includes: Pattern (AAA/ABB/ABA/ABC), UK & US IPA, TTS overrides,
+       and natural B1-level example sentences for Present, Past, & Participle.
+    ===================================================================== */
+    const VERBS = [
+      { id: 1, base: "be", past: "was/were", pp: "been", pat: "ABC",
+        uk: ["/biː/", "/wɒz/ /wɜː/", "/biːn/"], us: ["/biː/", "/wʌz/ /wɜːr/", "/bɪn/"],
+        ex: [
+          "I want to *be* more confident when speaking English.",
+          "I *was* nervous at first, and my classmates *were* very supportive.",
+          "We have *been* friends since university."
+        ] },
+      { id: 2, base: "become", past: "became", pp: "become", pat: "ABA",
+        uk: ["/bɪˈkʌm/", "/bɪˈkeɪm/", "/bɪˈkʌm/"], us: ["/bɪˈkʌm/", "/bɪˈkeɪm/", "/bɪˈkʌm/"],
+        ex: [
+          "With regular practice, it can *become* much easier to speak fluently.",
+          "She *became* the manager of the café last year.",
+          "Remote work has *become* very popular recently."
+        ] },
+      { id: 3, base: "begin", past: "began", pp: "begun", pat: "ABC",
+        uk: ["/bɪˈɡɪn/", "/bɪˈɡæn/", "/bɪˈɡʌn/"], us: ["/bɪˈɡɪn/", "/bɪˈɡæn/", "/bɪˈɡʌn/"],
+        ex: [
+          "Our evening classes *begin* at six thirty.",
+          "It *began* to rain just as we reached the station.",
+          "The festival has already *begun* in the main square."
+        ] },
+      { id: 4, base: "bite", past: "bit", pp: "bitten", pat: "ABC",
+        uk: ["/baɪt/", "/bɪt/", "/ˈbɪt.ən/"], us: ["/baɪt/", "/bɪt/", "/ˈbɪt.ən/"],
+        ex: [
+          "Be careful, some insects *bite* near the river at dusk.",
+          "A mosquito *bit* me on the ankle while we were camping.",
+          "Have you ever been *bitten* by a stray animal?"
+        ] },
+      { id: 5, base: "blow", past: "blew", pp: "blown", pat: "ABC",
+        uk: ["/bləʊ/", "/bluː/", "/bləʊn/"], us: ["/bloʊ/", "/bluː/", "/bloʊn/"],
+        ex: [
+          "Strong winds often *blow* across the coast in autumn.",
+          "She closed her eyes and *blew* out all the birthday candles.",
+          "The storm has *blown* down several trees in the park."
+        ] },
+      { id: 6, base: "break", past: "broke", pp: "broken", pat: "ABC",
+        uk: ["/breɪk/", "/brəʊk/", "/ˈbrəʊ.kən/"], us: ["/breɪk/", "/broʊk/", "/ˈbroʊ.kən/"],
+        ex: [
+          "Try not to *break* any plates while packing the boxes.",
+          "He slipped on the stairs and *broke* his phone screen.",
+          "Someone has accidentally *broken* the coffee machine."
+        ] },
+      { id: 7, base: "bring", past: "brought", pp: "brought", pat: "ABB",
+        uk: ["/brɪŋ/", "/brɔːt/", "/brɔːt/"], us: ["/brɪŋ/", "/brɔːt/", "/brɔːt/"],
+        ex: [
+          "Please *bring* your laptop to the workshop tomorrow.",
+          "She *brought* homemade snacks for the whole team.",
+          "I have *brought* an extra umbrella in case it rains."
+        ] },
+      { id: 8, base: "build", past: "built", pp: "built", pat: "ABB",
+        uk: ["/bɪld/", "/bɪlt/", "/bɪlt/"], us: ["/bɪld/", "/bɪlt/", "/bɪlt/"],
+        ex: [
+          "The city plans to *build* a new cycle path along the river.",
+          "They *built* this library over a century ago.",
+          "The engineers have *built* an eco-friendly bridge here."
+        ] },
+      { id: 9, base: "burn", past: "burnt/burned", pp: "burnt/burned", pat: "ABB",
+        uk: ["/bɜːn/", "/bɜːnt/ /bɜːnd/", "/bɜːnt/ /bɜːnd/"], us: ["/bɜːrn/", "/bɜːrnt/ /bɜːrnd/", "/bɜːrnt/ /bɜːrnd/"],
+        ex: [
+          "Lower the heat so you don't *burn* the sauce.",
+          "I got distracted by a call and *burnt* the garlic bread.",
+          "He has *burned* his fingers on the hot oven tray."
+        ] },
+      { id: 10, base: "buy", past: "bought", pp: "bought", pat: "ABB",
+        uk: ["/baɪ/", "/bɔːt/", "/bɔːt/"], us: ["/baɪ/", "/bɔːt/", "/bɔːt/"],
+        ex: [
+          "We usually *buy* local vegetables at the weekend market.",
+          "They *bought* a second-hand car for their road trip.",
+          "She has already *bought* train tickets for Friday."
+        ] },
+      { id: 11, base: "catch", past: "caught", pp: "caught", pat: "ABB",
+        uk: ["/kætʃ/", "/kɔːt/", "/kɔːt/"], us: ["/kætʃ/", "/kɔːt/", "/kɔːt/"],
+        ex: [
+          "I need to leave early to *catch* the 7:45 express train.",
+          "He sprinted down the street and *caught* the last bus.",
+          "Half the office has *caught* the flu this winter."
+        ] },
+      { id: 12, base: "choose", past: "chose", pp: "chosen", pat: "ABC",
+        uk: ["/tʃuːz/", "/tʃəʊz/", "/ˈtʃəʊ.zən/"], us: ["/tʃuːz/", "/tʃoʊz/", "/ˈtʃoʊ.zən/"],
+        ex: [
+          "It is hard to *choose* between the mountains and the beach.",
+          "She *chose* a quiet seat near the window to read.",
+          "We have *chosen* a local charity to support this year."
+        ] },
+      { id: 13, base: "come", past: "came", pp: "come", pat: "ABA",
+        uk: ["/kʌm/", "/keɪm/", "/kʌm/"], us: ["/kʌm/", "/keɪm/", "/kʌm/"],
+        ex: [
+          "Would you like to *come* to our study group on Thursday?",
+          "My relatives *came* from abroad to celebrate the wedding.",
+          "Has the package you ordered *come* yet?"
+        ] },
+      { id: 14, base: "cost", past: "cost", pp: "cost", pat: "AAA",
+        uk: ["/kɒst/", "/kɒst/", "/kɒst/"], us: ["/kɔːst/", "/kɔːst/", "/kɔːst/"],
+        ex: [
+          "Flights usually *cost* less if you book them early.",
+          "The hotel room *cost* much more during the festival.",
+          "That mistake has *cost* the company a lot of time."
+        ] },
+      { id: 15, base: "cut", past: "cut", pp: "cut", pat: "AAA",
+        uk: ["/kʌt/", "/kʌt/", "/kʌt/"], us: ["/kʌt/", "/kʌt/", "/kʌt/"],
+        ex: [
+          "We are trying to *cut* down on plastic waste at home.",
+          "He accidentally *cut* his thumb while opening the box.",
+          "The council has *cut* the grass in the park today."
+        ] },
+      { id: 16, base: "do", past: "did", pp: "done", pat: "ABC",
+        uk: ["/duː/", "/dɪd/", "/dʌn/"], us: ["/duː/", "/dɪd/", "/dʌn/"],
+        ex: [
+          "I always *do* some stretching before going for a run.",
+          "We *did* a lot of research before choosing a hotel.",
+          "Have you *done* all the exercises in Unit 4?"
+        ] },
+      { id: 17, base: "draw", past: "drew", pp: "drawn", pat: "ABC",
+        uk: ["/drɔː/", "/druː/", "/drɔːn/"], us: ["/drɔː/", "/druː/", "/drɔːn/"],
+        ex: [
+          "She likes to *draw* quick sketches of buildings she visits.",
+          "He *drew* a simple diagram to explain how the app works.",
+          "The artist has *drawn* illustrations for five children's books."
+        ] },
+      { id: 18, base: "drink", past: "drank", pp: "drunk", pat: "ABC",
+        uk: ["/drɪŋk/", "/dræŋk/", "/drʌŋk/"], us: ["/drɪŋk/", "/dræŋk/", "/drʌŋk/"],
+        ex: [
+          "I try to *drink* at least two litres of water a day.",
+          "We *drank* hot chocolate after walking in the snow.",
+          "I have already *drunk* too much coffee this morning."
+        ] },
+      { id: 19, base: "drive", past: "drove", pp: "driven", pat: "ABC",
+        uk: ["/draɪv/", "/drəʊv/", "/ˈdrɪv.ən/"], us: ["/draɪv/", "/droʊv/", "/ˈdrɪv.ən/"],
+        ex: [
+          "I prefer to take the train rather than *drive* in heavy traffic.",
+          "We *drove* across the countryside to visit my grandparents.",
+          "Have you ever *driven* on the left side of the road?"
+        ] },
+      { id: 20, base: "earn", past: "earned/earnt", pp: "earned/earnt", pat: "ABB",
+        uk: ["/ɜːn/", "/ɜːnd/ /ɜːnt/", "/ɜːnd/ /ɜːnt/"], us: ["/ɜːrn/", "/ɜːrnd/ /ɜːrnt/", "/ɜːrnd/ /ɜːrnt/"],
+        ex: [
+          "She works part-time to *earn* extra money for university.",
+          "He *earned* enough last summer to pay for his trip.",
+          "They have *earned* a great reputation for quality service."
+        ] },
+      { id: 21, base: "eat", past: "ate", pp: "eaten", pat: "ABC",
+        uk: ["/iːt/", "/et/", "/ˈiː.tən/"], us: ["/iːt/", "/eɪt/", "/ˈiː.tən/"],
+        ex: [
+          "We rarely *eat* out during the week.",
+          "I *ate* a huge bowl of pasta after the gym.",
+          "Have you ever *eaten* spicy street food in Thailand?"
+        ] },
+      { id: 22, base: "fall", past: "fell", pp: "fallen", pat: "ABC",
+        uk: ["/fɔːl/", "/fel/", "/ˈfɔː.lən/"], us: ["/fɔːl/", "/fel/", "/ˈfɔː.lən/"],
+        ex: [
+          "Temperatures usually *fall* sharply after sunset in the desert.",
+          "He *fell* asleep on the sofa while watching the documentary.",
+          "Ticket prices have *fallen* since last month."
+        ] },
+      { id: 23, base: "feed", past: "fed", pp: "fed", pat: "ABB",
+        uk: ["/fiːd/", "/fed/", "/fed/"], us: ["/fiːd/", "/fed/", "/fed/"],
+        ex: [
+          "Could you *feed* my cat while I am away this weekend?",
+          "She *fed* the ducks near the lake with her little brother.",
+          "Don't worry, I have already *fed* the dog."
+        ] },
+      { id: 24, base: "feel", past: "felt", pp: "felt", pat: "ABB",
+        uk: ["/fiːl/", "/felt/", "/felt/"], us: ["/fiːl/", "/felt/", "/felt/"],
+        ex: [
+          "I always *feel* more energetic after a brisk walk.",
+          "He *felt* proud when he finished his first presentation.",
+          "I have never *felt* so welcome in a new city."
+        ] },
+      { id: 25, base: "find", past: "found", pp: "found", pat: "ABB",
+        uk: ["/faɪnd/", "/faʊnd/", "/faʊnd/"], us: ["/faɪnd/", "/faʊnd/", "/faʊnd/"],
+        ex: [
+          "It can be difficult to *find* affordable apartments downtown.",
+          "We *found* a wonderful little bookshop on a side street.",
+          "Scientists have *found* a new way to recycle old batteries."
+        ] },
+      { id: 26, base: "forget", past: "forgot", pp: "forgotten", pat: "ABC",
+        uk: ["/fəˈɡet/", "/fəˈɡɒt/", "/fəˈɡɒt.ən/"], us: ["/fərˈɡet/", "/fərˈɡɑːt/", "/fərˈɡɑːt.ən/"],
+        ex: [
+          "Don't *forget* to attach your CV before sending the email.",
+          "I *forgot* to set my alarm and overslept this morning.",
+          "I have completely *forgotten* the password to that account."
+        ] },
+      { id: 27, base: "freeze", past: "froze", pp: "frozen", pat: "ABC",
+        uk: ["/friːz/", "/frəʊz/", "/ˈfrəʊ.zən/"], us: ["/friːz/", "/froʊz/", "/ˈfroʊ.zən/"],
+        ex: [
+          "You can *freeze* the leftover soup and eat it next week.",
+          "The lake *froze* completely during the cold snap in January.",
+          "My laptop screen has *frozen* again!"
+        ] },
+      { id: 28, base: "get", past: "got", pp: "got", pat: "ABB",
+        uk: ["/ɡet/", "/ɡɒt/", "/ɡɒt/"], us: ["/ɡet/", "/ɡɑːt/", "/ɡɑːt/"],
+        ex: [
+          "How do you usually *get* to work in the morning?",
+          "She *got* a promotion after leading the project successfully.",
+          "The traffic has *got* much worse since they closed that road."
+        ] },
+      { id: 29, base: "give", past: "gave", pp: "given", pat: "ABC",
+        uk: ["/ɡɪv/", "/ɡeɪv/", "/ˈɡɪv.ən/"], us: ["/ɡɪv/", "/ɡeɪv/", "/ˈɡɪv.ən/"],
+        ex: [
+          "Could you *give* me some feedback on my essay?",
+          "The guide *gave* us a fascinating tour of the old town.",
+          "He has *given* up eating sugar for a month."
+        ] },
+      { id: 30, base: "go", past: "went", pp: "gone", pat: "ABC",
+        uk: ["/ɡəʊ/", "/went/", "/ɡɒn/"], us: ["/ɡoʊ/", "/went/", "/ɡɔːn/"],
+        ex: [
+          "We *go* hiking in the hills whenever the weather is clear.",
+          "They *went* to a jazz concert on Saturday night.",
+          "Sarah isn't at her desk; she has *gone* out for lunch."
+        ] },
+      { id: 31, base: "grow", past: "grew", pp: "grown", pat: "ABC",
+        uk: ["/ɡrəʊ/", "/ɡruː/", "/ɡrəʊn/"], us: ["/ɡroʊ/", "/ɡruː/", "/ɡroʊn/"],
+        ex: [
+          "We *grow* fresh basil and tomatoes on our sunny balcony.",
+          "The small start-up *grew* rapidly in its second year.",
+          "Online shopping has *grown* enormously over the past decade."
+        ] },
+      { id: 32, base: "have", past: "had", pp: "had", pat: "ABB",
+        uk: ["/hæv/", "/hæd/", "/hæd/"], us: ["/hæv/", "/hæd/", "/hæd/"],
+        ex: [
+          "We *have* a team meeting every Monday at ten.",
+          "I *had* a brilliant idea while walking home yesterday.",
+          "Have you *had* a chance to read the report yet?"
+        ] },
+      { id: 33, base: "hear", past: "heard", pp: "heard", pat: "ABB",
+        uk: ["/hɪə/", "/hɜːd/", "/hɜːd/"], us: ["/hɪr/", "/hɜːrd/", "/hɜːrd/"],
+        ex: [
+          "I can *hear* birds singing outside my window every dawn.",
+          "I *heard* an interesting podcast about sleep habits today.",
+          "Have you *heard* from David since he moved to Berlin?"
+        ] },
+      { id: 34, base: "hit", past: "hit", pp: "hit", pat: "AAA",
+        uk: ["/hɪt/", "/hɪt/", "/hɪt/"], us: ["/hɪt/", "/hɪt/", "/hɪt/"],
+        ex: [
+          "Just *hit* the space bar to pause the video.",
+          "A sudden storm *hit* the island late last night.",
+          "The song has *hit* number one in five different countries."
+        ] },
+      { id: 35, base: "hold", past: "held", pp: "held", pat: "ABB",
+        uk: ["/həʊld/", "/held/", "/held/"], us: ["/hoʊld/", "/held/", "/held/"],
+        ex: [
+          "Could you *hold* the lift door for a second, please?",
+          "The school *held* an international food fair last Friday.",
+          "She has *held* this position for nearly four years."
+        ] },
+      { id: 36, base: "hurt", past: "hurt", pp: "hurt", pat: "AAA",
+        uk: ["/hɜːt/", "/hɜːt/", "/hɜːt/"], us: ["/hɜːrt/", "/hɜːrt/", "/hɜːrt/"],
+        ex: [
+          "My eyes *hurt* when I stare at a screen for too long.",
+          "He *hurt* his shoulder while lifting a heavy suitcase.",
+          "Luckily, nobody was *hurt* in the minor accident."
+        ] },
+      { id: 37, base: "keep", past: "kept", pp: "kept", pat: "ABB",
+        uk: ["/kiːp/", "/kept/", "/kept/"], us: ["/kiːp/", "/kept/", "/kept/"],
+        ex: [
+          "I *keep* a small notebook in my bag for new English phrases.",
+          "She *kept* calm even when the flight was cancelled.",
+          "He has *kept* his promise to call us every Sunday."
+        ] },
+      { id: 38, base: "know", past: "knew", pp: "known", pat: "ABC",
+        uk: ["/nəʊ/", "/njuː/", "/nəʊn/"], us: ["/noʊ/", "/nuː/", "/noʊn/"],
+        ex: [
+          "Do you *know* anyone who speaks Spanish fluently?",
+          "I *knew* right away that we were going to get along well.",
+          "We have *known* each other for more than ten years."
+        ] },
+      { id: 39, base: "learn", past: "learned/learnt", pp: "learned/learnt", pat: "ABB",
+        uk: ["/lɜːn/", "/lɜːnd/ /lɜːnt/", "/lɜːnd/ /lɜːnt/"], us: ["/lɜːrn/", "/lɜːrnd/ /lɜːrnt/", "/lɜːrnd/ /lɜːrnt/"],
+        ex: [
+          "It takes patience to *learn* a musical instrument.",
+          "She *learned* how to cook traditional dishes from her aunt.",
+          "I have *learnt* a lot from working with this team."
+        ] },
+      { id: 40, base: "leave", past: "left", pp: "left", pat: "ABB",
+        uk: ["/liːv/", "/left/", "/left/"], us: ["/liːv/", "/left/", "/left/"],
+        ex: [
+          "Please *leave* a message if I don't answer the phone.",
+          "We *left* the theatre early because the sound was broken.",
+          "Oh no, I think I have *left* my charger at the hotel."
+        ] },
+      { id: 41, base: "let", past: "let", pp: "let", pat: "AAA",
+        uk: ["/let/", "/let/", "/let/"], us: ["/let/", "/let/", "/let/"],
+        ex: [
+          "Please *let* me know when you arrive safely.",
+          "My neighbour kindly *let* me borrow his ladder yesterday.",
+          "The manager has *let* us finish early on Friday."
+        ] },
+      { id: 42, base: "lie", past: "lay", pp: "lain", pat: "ABC",
+        uk: ["/laɪ/", "/leɪ/", "/leɪn/"], us: ["/laɪ/", "/leɪ/", "/leɪn/"],
+        ex: [
+          "I like to *lie* on the grass and read on warm afternoons.",
+          "She *lay* down for twenty minutes to rest her back.",
+          "The fallen leaves have *lain* on the path all week."
+        ] },
+      { id: 43, base: "lose", past: "lost", pp: "lost", pat: "ABB",
+        uk: ["/luːz/", "/lɒst/", "/lɒst/"], us: ["/luːz/", "/lɔːst/", "/lɔːst/"],
+        ex: [
+          "Try not to *lose* focus during the listening exam.",
+          "Our team played well, even though we *lost* the match.",
+          "I have *lost* track of how many books I read this year."
+        ] },
+      { id: 44, base: "make", past: "made", pp: "made", pat: "ABB",
+        uk: ["/meɪk/", "/meɪd/", "/meɪd/"], us: ["/meɪk/", "/meɪd/", "/meɪd/"],
+        ex: [
+          "We should *make* a reservation before the restaurant fills up.",
+          "He *made* a few small mistakes, but his speech was great.",
+          "She has *made* amazing progress in English this semester."
+        ] },
+      { id: 45, base: "mean", past: "meant", pp: "meant", pat: "ABB",
+        uk: ["/miːn/", "/ment/", "/ment/"], us: ["/miːn/", "/ment/", "/ment/"],
+        ex: [
+          "What does this expression *mean* in everyday English?",
+          "I *meant* to reply to your text, but my battery died.",
+          "Your advice has always *meant* a great deal to me."
+        ] },
+      { id: 46, base: "meet", past: "met", pp: "met", pat: "ABB",
+        uk: ["/miːt/", "/met/", "/met/"], us: ["/miːt/", "/met/", "/met/"],
+        ex: [
+          "Let's *meet* outside the museum entrance at two.",
+          "I *met* my best friend at a language exchange event.",
+          "Have you *met* the new colleague from the design team?"
+        ] },
+      { id: 47, base: "pay", past: "paid", pp: "paid", pat: "ABB",
+        uk: ["/peɪ/", "/peɪd/", "/peɪd/"], us: ["/peɪ/", "/peɪd/", "/peɪd/"],
+        ex: [
+          "You should *pay* close attention to the pronunciation.",
+          "We *paid* for the museum tickets online to skip the queue.",
+          "Have you *paid* the internet bill for this month?"
+        ] },
+      { id: 48, base: "put", past: "put", pp: "put", pat: "AAA",
+        uk: ["/pʊt/", "/pʊt/", "/pʊt/"], us: ["/pʊt/", "/pʊt/", "/pʊt/"],
+        ex: [
+          "I always *put* my keys in the same bowl by the door.",
+          "She *put* a lot of effort into preparing the slides.",
+          "They have *put* up new signs throughout the station."
+        ] },
+      { id: 49, base: "read", past: "read", pp: "read", pat: "AAA",
+        tts: ["read", "red", "red"],
+        uk: ["/riːd/", "/red/", "/red/"], us: ["/riːd/", "/red/", "/red/"],
+        ex: [
+          "I *read* the news online while having breakfast.",
+          "I *read* a fascinating biography over the weekend.",
+          "Have you *read* any good mystery novels recently?"
+        ],
+        exTTS: [
+          null,
+          "I red a fascinating biography over the weekend.",
+          "Have you red any good mystery novels recently?"
+        ] },
+      { id: 50, base: "ride", past: "rode", pp: "ridden", pat: "ABC",
+        uk: ["/raɪd/", "/rəʊd/", "/ˈrɪd.ən/"], us: ["/raɪd/", "/roʊd/", "/ˈrɪd.ən/"],
+        ex: [
+          "Many people in this city *ride* bicycles to work.",
+          "We *rode* along the coastal trail for two hours.",
+          "Have you ever *ridden* a camel in the desert?"
+        ] },
+      { id: 51, base: "run", past: "ran", pp: "run", pat: "ABA",
+        uk: ["/rʌn/", "/ræn/", "/rʌn/"], us: ["/rʌn/", "/ræn/", "/rʌn/"],
+        ex: [
+          "Buses *run* every ten minutes during rush hour.",
+          "She *ran* her first ten-kilometre race last Sunday.",
+          "We have *run* out of milk, so I'll go to the shop."
+        ] },
+      { id: 52, base: "say", past: "said", pp: "said", pat: "ABB",
+        uk: ["/seɪ/", "/sed/", "/sed/"], us: ["/seɪ/", "/sed/", "/sed/"],
+        ex: [
+          "People often *say* that travel broadens the mind.",
+          "The weather forecast *said* it would be sunny all weekend.",
+          "He has already *said* that he can help us move."
+        ] },
+      { id: 53, base: "see", past: "saw", pp: "seen", pat: "ABC",
+        uk: ["/siː/", "/sɔː/", "/siːn/"], us: ["/siː/", "/sɔː/", "/siːn/"],
+        ex: [
+          "I can *see* why everyone recommends this café.",
+          "We *saw* an incredible sunset from the top of the hill.",
+          "Have you *seen* the latest episode of that series?"
+        ] },
+      { id: 54, base: "sell", past: "sold", pp: "sold", pat: "ABB",
+        uk: ["/sel/", "/səʊld/", "/səʊld/"], us: ["/sel/", "/soʊld/", "/soʊld/"],
+        ex: [
+          "That bakery *sells* fresh sourdough bread every morning.",
+          "He *sold* his old guitar online in less than an hour.",
+          "The concert has completely *sold* out already."
+        ] },
+      { id: 55, base: "send", past: "sent", pp: "sent", pat: "ABB",
+        uk: ["/send/", "/sent/", "/sent/"], us: ["/send/", "/sent/", "/sent/"],
+        ex: [
+          "I will *send* you the link as soon as I get home.",
+          "She *sent* a thank-you card after the job interview.",
+          "We have *sent* out invitations for the graduation dinner."
+        ] },
+      { id: 56, base: "shine", past: "shone", pp: "shone", pat: "ABB",
+        uk: ["/ʃaɪn/", "/ʃɒn/", "/ʃɒn/"], us: ["/ʃaɪn/", "/ʃoʊn/", "/ʃoʊn/"],
+        ex: [
+          "The stars *shine* brightly when you are far from city lights.",
+          "The morning sun *shone* directly through the kitchen window.",
+          "The sun has *shone* every single day of our holiday."
+        ] },
+      { id: 57, base: "show", past: "showed", pp: "shown", pat: "ABC",
+        uk: ["/ʃəʊ/", "/ʃəʊd/", "/ʃəʊn/"], us: ["/ʃoʊ/", "/ʃoʊd/", "/ʃoʊn/"],
+        ex: [
+          "Could you *show* me how to use this photo editor?",
+          "Our host *showed* us all the best local restaurants.",
+          "Recent studies have *shown* the benefits of daily walking."
+        ] },
+      { id: 58, base: "shut", past: "shut", pp: "shut", pat: "AAA",
+        uk: ["/ʃʌt/", "/ʃʌt/", "/ʃʌt/"], us: ["/ʃʌt/", "/ʃʌt/", "/ʃʌt/"],
+        ex: [
+          "Please *shut* the gate behind you so the dog stays inside.",
+          "She *shut* her laptop and took a well-deserved break.",
+          "The museum has *shut* early today for a private event."
+        ] },
+      { id: 59, base: "sing", past: "sang", pp: "sung", pat: "ABC",
+        uk: ["/sɪŋ/", "/sæŋ/", "/sʌŋ/"], us: ["/sɪŋ/", "/sæŋ/", "/sʌŋ/"],
+        ex: [
+          "I sometimes *sing* along to music while cooking dinner.",
+          "The audience *sang* every word of the final song.",
+          "She has *sung* on stage in front of hundreds of people."
+        ] },
+      { id: 60, base: "sit", past: "sat", pp: "sat", pat: "ABB",
+        uk: ["/sɪt/", "/sæt/", "/sæt/"], us: ["/sɪt/", "/sæt/", "/sæt/"],
+        ex: [
+          "I prefer to *sit* near the front during lectures.",
+          "We *sat* outside on the terrace and talked for hours.",
+          "He has *sat* in traffic for nearly forty minutes."
+        ] },
+      { id: 61, base: "sleep", past: "slept", pp: "slept", pat: "ABB",
+        uk: ["/sliːp/", "/slept/", "/slept/"], us: ["/sliːp/", "/slept/", "/slept/"],
+        ex: [
+          "Most adults need to *sleep* between seven and eight hours.",
+          "I *slept* deeply after hiking all afternoon.",
+          "Have you *slept* better since buying the new pillow?"
+        ] },
+      { id: 62, base: "speak", past: "spoke", pp: "spoken", pat: "ABC",
+        uk: ["/spiːk/", "/spəʊk/", "/ˈspəʊ.kən/"], us: ["/spiːk/", "/spoʊk/", "/ˈspoʊ.kən/"],
+        ex: [
+          "We *speak* only English during our conversation club.",
+          "She *spoke* with great enthusiasm about her volunteer work.",
+          "I have already *spoken* to the landlord about the heating."
+        ] },
+      { id: 63, base: "spend", past: "spent", pp: "spent", pat: "ABB",
+        uk: ["/spend/", "/spent/", "/spent/"], us: ["/spend/", "/spent/", "/spent/"],
+        ex: [
+          "How much time do you *spend* on your phone each day?",
+          "We *spent* a relaxing weekend at a cabin by the lake.",
+          "He has *spent* years learning how to restore old bicycles."
+        ] },
+      { id: 64, base: "spill", past: "spilled/spilt", pp: "spilled/spilt", pat: "ABB",
+        uk: ["/spɪl/", "/spɪld/ /spɪlt/", "/spɪld/ /spɪlt/"], us: ["/spɪl/", "/spɪld/ /spɪlt/", "/spɪld/ /spɪlt/"],
+        ex: [
+          "Hold the mug carefully so you don't *spill* hot tea.",
+          "I accidentally *spilled* coffee all over my notes this morning.",
+          "Someone has *spilt* water on the kitchen floor."
+        ] },
+      { id: 65, base: "stand", past: "stood", pp: "stood", pat: "ABB",
+        uk: ["/stænd/", "/stʊd/", "/stʊd/"], us: ["/stænd/", "/stʊd/", "/stʊd/"],
+        ex: [
+          "I like to *stand* up and stretch every hour at work.",
+          "We *stood* in the queue for half an hour to try the bakery.",
+          "That stone tower has *stood* on the cliff for centuries."
+        ] },
+      { id: 66, base: "stick", past: "stuck", pp: "stuck", pat: "ABB",
+        uk: ["/stɪk/", "/stʌk/", "/stʌk/"], us: ["/stɪk/", "/stʌk/", "/stʌk/"],
+        ex: [
+          "It is important to *stick* to a realistic study schedule.",
+          "She *stuck* colourful sticky notes around her desk.",
+          "We have *stuck* with the same plan since the beginning."
+        ] },
+      { id: 67, base: "swim", past: "swam", pp: "swum", pat: "ABC",
+        uk: ["/swɪm/", "/swæm/", "/swʌm/"], us: ["/swɪm/", "/swæm/", "/swʌm/"],
+        ex: [
+          "I *swim* thirty lengths at the sports centre every Tuesday.",
+          "We *swam* in the clear blue bay before breakfast.",
+          "Have you ever *swum* in cold ocean water?"
+        ] },
+      { id: 68, base: "take", past: "took", pp: "taken", pat: "ABC",
+        uk: ["/teɪk/", "/tʊk/", "/ˈteɪ.kən/"], us: ["/teɪk/", "/tʊk/", "/ˈteɪ.kən/"],
+        ex: [
+          "It usually *takes* me twenty minutes to walk to the station.",
+          "She *took* detailed notes during the guest lecture.",
+          "He has *taken* up photography as a weekend hobby."
+        ] },
+      { id: 69, base: "teach", past: "taught", pp: "taught", pat: "ABB",
+        uk: ["/tiːtʃ/", "/tɔːt/", "/tɔːt/"], us: ["/tiːtʃ/", "/tɔːt/", "/tɔːt/"],
+        ex: [
+          "Could you *teach* me a few useful phrases in your language?",
+          "My older sister *taught* me how to ride a bike.",
+          "That experience has *taught* me to stay patient."
+        ] },
+      { id: 70, base: "tell", past: "told", pp: "told", pat: "ABB",
+        uk: ["/tel/", "/təʊld/", "/təʊld/"], us: ["/tel/", "/toʊld/", "/toʊld/"],
+        ex: [
+          "Can you *tell* me the quickest way to the city centre?",
+          "He *told* us a hilarious story about his first job.",
+          "I have already *told* everyone about the change of date."
+        ] },
+      { id: 71, base: "think", past: "thought", pp: "thought", pat: "ABB",
+        uk: ["/θɪŋk/", "/θɔːt/", "/θɔːt/"], us: ["/θɪŋk/", "/θɔːt/", "/θɔːt/"],
+        ex: [
+          "I *think* listening to podcasts is a great way to improve.",
+          "I *thought* the museum would be crowded, but it was quiet.",
+          "Have you *thought* about applying for that scholarship?"
+        ] },
+      { id: 72, base: "throw", past: "threw", pp: "thrown", pat: "ABC",
+        uk: ["/θrəʊ/", "/θruː/", "/θrəʊn/"], us: ["/θroʊ/", "/θruː/", "/θroʊn/"],
+        ex: [
+          "Don't *throw* away glass jars; we can reuse them.",
+          "He *threw* the frisbee right across the field.",
+          "She has *thrown* out all the clothes she no longer wears."
+        ] },
+      { id: 73, base: "understand", past: "understood", pp: "understood", pat: "ABB",
+        uk: ["/ˌʌn.dəˈstænd/", "/ˌʌn.dəˈstʊd/", "/ˌʌn.dəˈstʊd/"], us: ["/ˌʌn.dərˈstænd/", "/ˌʌn.dərˈstʊd/", "/ˌʌn.dərˈstʊd/"],
+        ex: [
+          "I *understand* fast speech much better with subtitles.",
+          "Everyone *understood* the rules after a quick example.",
+          "Have you *understood* how the new grammar tense works?"
+        ] },
+      { id: 74, base: "wake", past: "woke", pp: "woken", pat: "ABC",
+        uk: ["/weɪk/", "/wəʊk/", "/ˈwəʊ.kən/"], us: ["/weɪk/", "/woʊk/", "/ˈwoʊ.kən/"],
+        ex: [
+          "I normally *wake* up before my alarm rings.",
+          "The sound of thunder *woke* me in the middle of the night.",
+          "Have you ever *woken* up early just to watch the sunrise?"
+        ] },
+      { id: 75, base: "wear", past: "wore", pp: "worn", pat: "ABC",
+        uk: ["/weə/", "/wɔː/", "/wɔːn/"], us: ["/wer/", "/wɔːr/", "/wɔːrn/"],
+        ex: [
+          "You should *wear* layers because the weather changes quickly.",
+          "She *wore* a bright green jacket so we could spot her easily.",
+          "He has *worn* those hiking boots on every single trip."
+        ] },
+      { id: 76, base: "win", past: "won", pp: "won", pat: "ABB",
+        uk: ["/wɪn/", "/wʌn/", "/wʌn/"], us: ["/wɪn/", "/wʌn/", "/wʌn/"],
+        ex: [
+          "Our local team hopes to *win* the championship this season.",
+          "Her short film *won* first prize at the student festival.",
+          "Have you ever *won* anything in a raffle or competition?"
+        ] },
+      { id: 77, base: "write", past: "wrote", pp: "written", pat: "ABC",
+        uk: ["/raɪt/", "/rəʊt/", "/ˈrɪt.ən/"], us: ["/raɪt/", "/roʊt/", "/ˈrɪt.ən/"],
+        ex: [
+          "I *write* a short journal entry in English every evening.",
+          "She *wrote* a thoughtful review of the hotel we stayed in.",
+          "He has *written* more than twenty articles for the blog."
+        ] }
+    ];
+
+    /* =====================================================================
+       CRISP INLINE VECTOR ICONS (ZERO EXTERNAL DEPENDENCIES)
+    ===================================================================== */
+    const ICONS = {
+      sun: `<svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>`,
+      moon: `<svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`,
+      play: `<svg class="ico-sm" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.5l14 7.5-14 7.5z"/></svg>`,
+      pause: `<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4.5" height="16" rx="1.2"/><rect x="13.5" y="4" width="4.5" height="16" rx="1.2"/></svg>`,
+      next: `<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M5 4.5l10 7.5-10 7.5z"/><rect x="16.5" y="4.5" width="3" height="15" rx="1"/></svg>`,
+      close: `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>`,
+      speaker: `<svg class="ico-sm spk-static" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`,
+      wave: `<span class="wave-bars" aria-hidden="true"><i></i><i></i><i></i></span>`,
+      starFill: `<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>`,
+      starOutline: `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>`,
+      check: `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>`,
+      flame: `<svg class="ico-sm" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 3.2-1.8 5.2-2.6 7.1-.7 1.7.1 3.4 1.3 4.2-.2-1.2.4-2.5 1.4-3.3.5 1.9 2.4 2.8 2.4 5.2 0 2.6-2.1 4.8-4.7 4.8S5 17.8 5 15.1c0-3.7 2.8-6.4 4.4-8.8C10.3 4.9 11.4 3.4 12 2zm3.8 5.6c2.2 2.1 3.2 4.6 3.2 7.5 0 3.8-3.1 6.9-7 6.9-1.1 0-2.1-.2-3-.7 2.6-.1 4.8-2.3 4.8-5.1 0-2.7-1.7-4.4-1.7-4.4s2.5-.6 3.7-4.2z"/></svg>`,
+      chevDown: `<svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`,
+      chevUp: `<svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>`
+    };
+
+    /* =====================================================================
+       PERSISTENT PREFERENCES (localStorage — B1-specific keys)
+    ===================================================================== */
+    const STORE = {
+      theme: 'iv_b1_v1_theme',
+      accent: 'iv_b1_v1_accent',
+      speed: 'iv_b1_v1_speed',
+      ipa: 'iv_b1_v1_ipa',
+      examples: 'iv_b1_v1_examples',
+      large: 'iv_b1_v1_large',
+      star: 'iv_b1_v1_star',
+      mastered: 'iv_b1_v2_mastered',
+      streakDate: 'iv_b1_v2_streak_date',
+      streakCount: 'iv_b1_v2_streak_count',
+      bestScore: 'iv_b1_v2_best_score'
+    };
+
+    function lsGet(key, fallback) {
+      try {
+        const v = localStorage.getItem(key);
+        return v !== null ? v : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function lsSet(key, val) {
+      try {
+        localStorage.setItem(key, val);
+      } catch (e) {}
+    }
+
+    let savedStarred = new Set();
+    let savedMastered = new Set();
+    try {
+      const arr = JSON.parse(lsGet(STORE.star, '[]'));
+      if (Array.isArray(arr)) savedStarred = new Set(arr);
+      const mArr = JSON.parse(lsGet(STORE.mastered, '[]'));
+      if (Array.isArray(mArr)) savedMastered = new Set(mArr);
+    } catch (e) {}
+
+    const state = {
+      theme: lsGet(STORE.theme, 'light'),
+      accent: lsGet(STORE.accent, 'en-GB'),
+      speed: parseFloat(lsGet(STORE.speed, '1')) === 0.75 ? 0.75 : 1.0,
+      showIPA: lsGet(STORE.ipa, '0') === '1',
+      showExamples: lsGet(STORE.examples, '0') === '1',
+      largeText: lsGet(STORE.large, '0') === '1',
+      hideMode: false,
+      filter: 'ALL',
+      search: '',
+      starred: savedStarred,
+      mastered: savedMastered,
+      bestScore: parseInt(lsGet(STORE.bestScore, '0'), 10) || 0,
+      streak: 1,
+      revealed: new Set(),
+      expandedExamples: new Set(),
+      voices: [],
+      audioUnlocked: false,
+      playToken: 0,
+      activeHighlightEl: null,
+      autoPlay: {
+        active: false,
+        paused: false,
+        list: [],
+        index: 0,
+        timer: null
+      }
+    };
+
+    /* =====================================================================
+       DOM REFERENCES
+    ===================================================================== */
+    const elSticky = document.getElementById('sticky-controls');
+    const elVerbList = document.getElementById('verb-list');
+    const elEmpty = document.getElementById('empty-state');
+    const elTtsNotice = document.getElementById('tts-notice');
+    const elHideBanner = document.getElementById('hide-banner');
+    const elBtnHideReset = document.getElementById('btn-hide-reset');
+    const elAzStrip = document.getElementById('az-strip');
+
+    const elStreakPill = document.getElementById('streak-pill');
+    const elMasteryLabel = document.getElementById('mastery-label');
+    const elMasteryPct = document.getElementById('mastery-pct');
+    const elMasteryFill = document.getElementById('mastery-fill');
+    const elBtnTop = document.getElementById('btn-top');
+    const elConfetti = document.getElementById('confetti-layer');
+
+    const elBtnTheme = document.getElementById('btn-theme');
+    const elBtnTextSize = document.getElementById('btn-textsize');
+    const elBtnUk = document.getElementById('btn-uk');
+    const elBtnUs = document.getElementById('btn-us');
+    const elBtnSpeed = document.getElementById('btn-speed');
+    const elBtnFlashcards = document.getElementById('btn-flashcards');
+    const elBtnQuiz = document.getElementById('btn-quiz');
+    const elSearch = document.getElementById('search-input');
+    const elSearchClear = document.getElementById('search-clear');
+    const elToolsStrip = document.getElementById('tools-strip');
+    const elChipLearn = document.getElementById('chip-learn');
+    const elChipStar = document.getElementById('chip-star');
+    const elBtnExamples = document.getElementById('btn-examples');
+    const elBtnIpa = document.getElementById('btn-ipa');
+    const elBtnHide = document.getElementById('btn-hide');
+    const elBtnAuto = document.getElementById('btn-auto');
+
+    const elApBar = document.getElementById('autoplay-bar');
+    const elApTitle = document.getElementById('ap-title');
+    const elApSub = document.getElementById('ap-sub');
+    const elApPause = document.getElementById('ap-pause');
+    const elApNext = document.getElementById('ap-next');
+    const elApStop = document.getElementById('ap-stop');
+
+    const elQuizModal = document.getElementById('quiz-modal');
+    const elQuizClose = document.getElementById('quiz-close');
+    const elQuizBestBadge = document.getElementById('quiz-best-badge');
+    const elQsrcAll = document.getElementById('qsrc-all');
+    const elQsrcStar = document.getElementById('qsrc-star');
+    const elQmodeChoice = document.getElementById('qmode-choice');
+    const elQmodeType = document.getElementById('qmode-type');
+    const elQmodeHear = document.getElementById('qmode-hear');
+    const elQuizBody = document.getElementById('quiz-body');
+
+    const elFcModal = document.getElementById('fc-modal');
+    const elFcClose = document.getElementById('fc-close');
+    const elFcPoolLearn = document.getElementById('fc-pool-learn');
+    const elFcPoolAll = document.getElementById('fc-pool-all');
+    const elFcPoolStar = document.getElementById('fc-pool-star');
+    const elFcBody = document.getElementById('fc-body');
+
+    // Static icon initialization
+    elApPause.innerHTML = ICONS.pause;
+    elApNext.innerHTML = ICONS.next;
+    elApStop.innerHTML = ICONS.close;
+    elQuizClose.innerHTML = ICONS.close;
+    elFcClose.innerHTML = ICONS.close;
+    elBtnAuto.innerHTML = `${ICONS.play}<span>Auto-Play</span>`;
+
+    /* =====================================================================
+       OFFLINE WEB AUDIO SFX & CONFETTI CELEBRATION
+    ===================================================================== */
+    let audioCtx = null;
+    function getAudioCtx() {
+      try {
+        if (!audioCtx) {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (AC) audioCtx = new AC();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        return audioCtx;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function playSfx(type) {
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      try {
+        const now = ctx.currentTime;
+        const playTone = (freq, start, dur, gainVal, wave = 'sine') => {
+          const osc = ctx.createOscillator();
+          const g = ctx.createGain();
+          osc.type = wave;
+          osc.frequency.setValueAtTime(freq, now + start);
+          g.gain.setValueAtTime(0.001, now + start);
+          g.gain.exponentialRampToValueAtTime(gainVal, now + start + 0.015);
+          g.gain.exponentialRampToValueAtTime(0.001, now + start + dur);
+          osc.connect(g);
+          g.connect(ctx.destination);
+          osc.start(now + start);
+          osc.stop(now + start + dur + 0.02);
+        };
+
+        if (type === 'ok') {
+          playTone(587.33, 0, 0.14, 0.08);
+          playTone(880, 0.09, 0.22, 0.08);
+        } else if (type === 'err') {
+          playTone(260, 0, 0.16, 0.07, 'triangle');
+          playTone(210, 0.12, 0.22, 0.07, 'triangle');
+        } else if (type === 'win') {
+          [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playTone(f, i * 0.09, 0.28, 0.08));
+        } else if (type === 'flip') {
+          playTone(440, 0, 0.07, 0.04);
+        }
+      } catch (e) {}
+    }
+
+    function launchConfetti() {
+      const colors = ['#ec4899', '#f472b6', '#c81e6a', '#f59e0b', '#10b981', '#3b82f6'];
+      elConfetti.innerHTML = '';
+      const count = 46;
+      for (let i = 0; i < count; i++) {
+        const p = document.createElement('div');
+        p.className = 'confetti-piece';
+        p.style.left = `${35 + Math.random() * 30}%`;
+        p.style.top = `${28 + Math.random() * 14}%`;
+        p.style.background = colors[i % colors.length];
+        p.style.setProperty('--tx', `${(Math.random() - 0.5) * 320}px`);
+        p.style.setProperty('--ty', `${160 + Math.random() * 280}px`);
+        p.style.setProperty('--rot', `${(Math.random() - 0.5) * 720}deg`);
+        p.style.animationDelay = `${Math.random() * 0.2}s`;
+        elConfetti.appendChild(p);
+      }
+      setTimeout(() => { elConfetti.innerHTML = ''; }, 1900);
+    }
+
+    /* =====================================================================
+       DAILY PRACTICE STREAK & MASTERY PROGRESS
+    ===================================================================== */
+    function initDailyStreak() {
+      const now = new Date();
+      const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+      const prevDate = lsGet(STORE.streakDate, '');
+      let count = parseInt(lsGet(STORE.streakCount, '0'), 10) || 0;
+
+      if (prevDate !== today) {
+        const yest = new Date(now.getTime() - 86400000);
+        const yestStr = `${yest.getFullYear()}-${String(yest.getMonth() + 1).padStart(2, '0')}-${String(yest.getDate()).padStart(2, '0')}`;
+        count = (prevDate === yestStr) ? count + 1 : 1;
+        lsSet(STORE.streakDate, today);
+        lsSet(STORE.streakCount, String(count));
+      }
+      state.streak = Math.max(1, count);
+      elStreakPill.innerHTML = `${ICONS.flame}<span>${state.streak} ${state.streak === 1 ? 'day' : 'days'}</span>`;
+    }
+
+    function updateMasteryUI() {
+      const m = state.mastered.size;
+      const total = VERBS.length;
+      const pct = Math.round((m / total) * 100);
+      elMasteryLabel.textContent = `${m} / ${total} Mastered`;
+      elMasteryPct.textContent = `${pct}%`;
+      elMasteryFill.style.width = `${pct}%`;
+      elChipLearn.textContent = `Still Learning (${total - m})`;
+    }
+
+    function toggleMastered(verbId) {
+      if (state.mastered.has(verbId)) {
+        state.mastered.delete(verbId);
+      } else {
+        state.mastered.add(verbId);
+        playSfx('ok');
+      }
+      lsSet(STORE.mastered, JSON.stringify(Array.from(state.mastered)));
+      updateMasteryUI();
+    }
+
+    /* =====================================================================
+       CROSS-PLATFORM WEB SPEECH API ENGINE
+    ===================================================================== */
+    const hasTTS = 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
+    if (!hasTTS) {
+      elTtsNotice.classList.add('visible');
+    }
+
+    function loadVoices() {
+      if (!hasTTS) return;
+      try {
+        state.voices = window.speechSynthesis.getVoices() || [];
+      } catch (e) {
+        state.voices = [];
+      }
+    }
+
+    if (hasTTS) {
+      loadVoices();
+      if (typeof window.speechSynthesis.onvoiceschanged !== 'undefined') {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+      }
+    }
+
+    function unlockAudioOnce() {
+      if (state.audioUnlocked || !hasTTS) return;
+      state.audioUnlocked = true;
+      loadVoices();
+      try {
+        const silent = new SpeechSynthesisUtterance('');
+        silent.volume = 0;
+        window.speechSynthesis.speak(silent);
+      } catch (e) {}
+    }
+    window.addEventListener('touchstart', unlockAudioOnce, { once: true, passive: true });
+    window.addEventListener('click', unlockAudioOnce, { once: true });
+
+    function pickBestVoice(langCode) {
+      if (!state.voices.length) loadVoices();
+      const target = langCode.toLowerCase();
+      const alt = target.replace('-', '_');
+
+      const matches = state.voices.filter(v => {
+        const l = (v.lang || '').toLowerCase();
+        return l === target || l === alt || l.startsWith(target);
+      });
+      if (!matches.length) return null;
+
+      const preferred = target === 'en-gb'
+        ? ['daniel', 'serena', 'martha', 'arthur', 'google uk english', 'kate', 'oliver', 'libby']
+        : ['samantha', 'alex', 'nicky', 'aaron', 'google us english', 'allison', 'ava', 'aria'];
+
+      for (const kw of preferred) {
+        const found = matches.find(v => (v.name || '').toLowerCase().includes(kw));
+        if (found) return found;
+      }
+      return matches.find(v => v.localService) || matches[0];
+    }
+
+    function getVerbFormTTS(verb, idx) {
+      if (verb.tts && verb.tts[idx]) return verb.tts[idx];
+      if (idx === 0) return verb.base;
+      if (idx === 1) return verb.past;
+      return verb.pp;
+    }
+
+    function clearHighlight() {
+      if (state.activeHighlightEl) {
+        state.activeHighlightEl.classList.remove('speaking');
+        state.activeHighlightEl = null;
+      }
+    }
+
+    function stopSpeech() {
+      state.playToken++;
+      clearHighlight();
+      if (hasTTS) {
+        try { window.speechSynthesis.cancel(); } catch (e) {}
+      }
+    }
+
+    function waitMs(ms, token) {
+      return new Promise(resolve => {
+        setTimeout(() => resolve(token === state.playToken), ms);
+      });
+    }
+
+    function speakUtteranceRaw(text, token, overrideAccent = null) {
+      return new Promise(resolve => {
+        if (!hasTTS || token !== state.playToken) {
+          resolve();
+          return;
+        }
+        try {
+          window.speechSynthesis.cancel();
+          const accentCode = overrideAccent || state.accent;
+          const u = new SpeechSynthesisUtterance(text);
+          u.lang = accentCode;
+          u.rate = state.speed;
+          u.pitch = 1.0;
+
+          const voice = pickBestVoice(accentCode);
+          if (voice) u.voice = voice;
+
+          let done = false;
+          const finish = () => {
+            if (done) return;
+            done = true;
+            clearTimeout(fallbackTimer);
+            resolve();
+          };
+
+          const maxWait = Math.max(2000, Math.min(9000, text.length * 130 + 1800));
+          const fallbackTimer = setTimeout(finish, maxWait);
+
+          u.onend = finish;
+          u.onerror = finish;
+          window.speechSynthesis.speak(u);
+        } catch (e) {
+          resolve();
+        }
+      });
+    }
+
+    async function speakSmart(rawText, highlightEl, token, overrideAccent = null) {
+      if (!hasTTS || token !== state.playToken) return;
+
+      clearHighlight();
+      if (highlightEl) {
+        state.activeHighlightEl = highlightEl;
+        highlightEl.classList.add('speaking');
+      }
+
+      const parts = String(rawText).split('/').map(s => s.trim()).filter(Boolean);
+      for (let i = 0; i < parts.length; i++) {
+        if (token !== state.playToken) break;
+        await speakUtteranceRaw(parts[i], token, overrideAccent);
+        if (i < parts.length - 1 && token === state.playToken) {
+          await waitMs(350, token);
+        }
+      }
+
+      if (state.activeHighlightEl === highlightEl) {
+        clearHighlight();
+      }
+    }
+
+    function getAccentDiffIndex(verb) {
+      for (let i = 1; i <= 2; i++) {
+        if (verb.uk[i] !== verb.us[i]) return i;
+      }
+      if (verb.uk[0] !== verb.us[0]) return 0;
+      return -1;
+    }
+
+    async function speakCompareUKUS(verb, btnEl, cardEl) {
+      if (state.autoPlay.active) stopAutoPlay();
+      const idx = getAccentDiffIndex(verb);
+      if (idx === -1) return;
+
+      const token = ++state.playToken;
+      const formBtn = cardEl ? cardEl.querySelectorAll('.form-btn')[idx] : null;
+      const wordTTS = getVerbFormTTS(verb, idx);
+      const origHTML = btnEl.innerHTML;
+
+      btnEl.classList.add('speaking');
+      btnEl.textContent = '🇬🇧 UK';
+      await speakSmart(wordTTS, formBtn, token, 'en-GB');
+
+      if (token === state.playToken) {
+        await waitMs(380, token);
+      }
+      if (token === state.playToken) {
+        btnEl.textContent = '🇺🇸 US';
+        await speakSmart(wordTTS, formBtn, token, 'en-US');
+      }
+
+      btnEl.classList.remove('speaking');
+      btnEl.innerHTML = origHTML;
+    }
+
+    async function speakVerbTriplet(verb, cardEl, pauseBetweenMs = 450, fromAutoPlay = false) {
+      if (!fromAutoPlay && state.autoPlay.active) {
+        stopAutoPlay();
+      }
+      const token = ++state.playToken;
+      const formBtns = cardEl ? cardEl.querySelectorAll('.form-btn') : [];
+      const playAllBtn = cardEl ? cardEl.querySelector('.play-all-btn') : null;
+      if (playAllBtn) playAllBtn.classList.add('speaking');
+
+      for (let i = 0; i < 3; i++) {
+        if (token !== state.playToken) break;
+        await speakSmart(getVerbFormTTS(verb, i), formBtns[i] || null, token);
+        if (i < 2 && token === state.playToken) {
+          await waitMs(pauseBetweenMs, token);
+        }
+      }
+
+      if (playAllBtn) playAllBtn.classList.remove('speaking');
+      return token === state.playToken;
+    }
+
+    async function speakVerbExamples(verb, cardEl) {
+      if (state.autoPlay.active) {
+        stopAutoPlay();
+      }
+      const token = ++state.playToken;
+      const exItems = cardEl ? cardEl.querySelectorAll('.example-item') : [];
+      const playExBtn = cardEl ? cardEl.querySelector('.play-ex-btn') : null;
+      if (playExBtn) playExBtn.classList.add('speaking');
+
+      for (let i = 0; i < verb.ex.length; i++) {
+        if (token !== state.playToken) break;
+        await speakSmart(plainExampleText(verb, i), exItems[i] || null, token);
+        if (i < verb.ex.length - 1 && token === state.playToken) {
+          await waitMs(500, token);
+        }
+      }
+
+      if (playExBtn) playExBtn.classList.remove('speaking');
+    }
+
+    /* =====================================================================
+       FORMATTING HELPERS
+    ===================================================================== */
+    function formatWordHTML(word) {
+      if (word.includes('/')) {
+        const [a, b] = word.split('/');
+        return `<span class="slash-stack"><span>${a}</span><span class="slash-sep">/</span><span>${b}</span></span>`;
+      }
+      return word;
+    }
+
+    function isLongWord(word) {
+      if (word.includes('/')) return false;
+      return word.length >= 10;
+    }
+
+    function formatExampleHTML(sentence) {
+      return sentence.replace(/\*([^*]+)\*/g, '<strong class="ex-hl">$1</strong>');
+    }
+
+    function plainExampleText(verb, idx) {
+      if (verb.exTTS && verb.exTTS[idx]) return verb.exTTS[idx];
+      return verb.ex[idx].replace(/\*/g, '');
+    }
+
+    /* =====================================================================
+       FILTERING & A–Z QUICK-JUMP STRIP
+    ===================================================================== */
+    function getFilteredVerbs() {
+      const q = state.search.trim().toLowerCase();
+      return VERBS.filter(v => {
+        if (state.filter === 'LEARN' && state.mastered.has(v.id)) return false;
+        if (state.filter === 'STAR' && !state.starred.has(v.id)) return false;
+        if (['AAA', 'ABB', 'ABA', 'ABC'].includes(state.filter) && v.pat !== state.filter) return false;
+        if (q) {
+          return v.base.toLowerCase().includes(q) ||
+                 v.past.toLowerCase().includes(q) ||
+                 v.pp.toLowerCase().includes(q);
+        }
+        return true;
+      });
+    }
+
+    function renderAZStrip(list) {
+      const letters = Array.from(new Set(list.map(v => v.base[0].toUpperCase()))).sort();
+      elAzStrip.innerHTML = '';
+
+      letters.forEach(letter => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'az-pill';
+        btn.textContent = letter;
+        btn.setAttribute('aria-label', `Jump to ${letter}`);
+        btn.addEventListener('click', () => {
+          elAzStrip.querySelectorAll('.az-pill').forEach(p => p.classList.remove('active'));
+          btn.classList.add('active');
+          const target = elVerbList.querySelector(`.verb-card[data-letter="${letter}"]`);
+          if (target) {
+            const stickyH = elSticky.offsetHeight + 10;
+            const y = target.getBoundingClientRect().top + window.scrollY - stickyH;
+            window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+          }
+        });
+        elAzStrip.appendChild(btn);
+      });
+    }
+
+    /* =====================================================================
+       UI STATE SYNC & VERB CARD RENDERING
+    ===================================================================== */
+    function applyPreferences() {
+      document.documentElement.setAttribute('data-theme', state.theme);
+      elBtnTheme.innerHTML = state.theme === 'dark' ? ICONS.sun : ICONS.moon;
+      lsSet(STORE.theme, state.theme);
+
+      document.body.classList.toggle('large-text', state.largeText);
+      elBtnTextSize.textContent = state.largeText ? 'A+' : 'A';
+      elBtnTextSize.classList.toggle('active', state.largeText);
+      lsSet(STORE.large, state.largeText ? '1' : '0');
+
+      document.body.classList.toggle('show-ipa', state.showIPA);
+      elBtnIpa.classList.toggle('active', state.showIPA);
+      lsSet(STORE.ipa, state.showIPA ? '1' : '0');
+
+      document.body.classList.toggle('show-all-examples', state.showExamples);
+      elBtnExamples.classList.toggle('active', state.showExamples);
+      elBtnExamples.textContent = state.showExamples ? 'All Examples: ON' : 'All Examples: OFF';
+      lsSet(STORE.examples, state.showExamples ? '1' : '0');
+
+      elBtnUk.classList.toggle('active', state.accent === 'en-GB');
+      elBtnUs.classList.toggle('active', state.accent === 'en-US');
+      lsSet(STORE.accent, state.accent);
+
+      elBtnSpeed.textContent = state.speed === 1.0 ? '1.0x' : '0.75x';
+      elBtnSpeed.classList.toggle('active', state.speed === 0.75);
+      lsSet(STORE.speed, String(state.speed));
+
+      elBtnHide.classList.toggle('active', state.hideMode);
+      elHideBanner.classList.toggle('visible', state.hideMode);
+      elBtnAuto.classList.toggle('active', state.autoPlay.active);
+
+      elToolsStrip.querySelectorAll('.tool-chip[data-filter]').forEach(ch => {
+        ch.classList.toggle('active', ch.dataset.filter === state.filter);
+      });
+
+      elChipStar.textContent = `★ Starred (${state.starred.size})`;
+      updateMasteryUI();
+    }
+
+    function renderVerbList() {
+      const list = getFilteredVerbs();
+      renderAZStrip(list);
+      elVerbList.innerHTML = '';
+
+      if (!list.length) {
+        elEmpty.classList.add('visible');
+        return;
+      }
+      elEmpty.classList.remove('visible');
+
+      const ipaKey = state.accent === 'en-GB' ? 'uk' : 'us';
+      const labels = ['Base', 'Past', 'Participle'];
+      const frag = document.createDocumentFragment();
+
+      list.forEach(verb => {
+        const card = document.createElement('article');
+        card.className = 'verb-card';
+        card.dataset.id = verb.id;
+        card.dataset.letter = verb.base[0].toUpperCase();
+
+        const isMastered = state.mastered.has(verb.id);
+        if (isMastered) card.classList.add('is-mastered');
+
+        if (state.autoPlay.active && state.autoPlay.list[state.autoPlay.index]?.id === verb.id) {
+          card.classList.add('auto-active');
+        }
+
+        const isExOpen = state.showExamples || state.expandedExamples.has(verb.id);
+        if (isExOpen) {
+          card.classList.add('ex-open');
+        }
+
+        // 1. CARD TOP ROW
+        const cardHeader = document.createElement('div');
+        cardHeader.className = 'card-header';
+
+        const headerLeft = document.createElement('div');
+        headerLeft.className = 'card-header-left';
+
+        const numBadge = document.createElement('span');
+        numBadge.className = 'verb-num';
+        numBadge.textContent = `#${verb.id}`;
+
+        const patBadge = document.createElement('span');
+        patBadge.className = `pat-badge pat-${verb.pat}`;
+        patBadge.textContent = verb.pat;
+
+        headerLeft.appendChild(numBadge);
+        headerLeft.appendChild(patBadge);
+
+        if (getAccentDiffIndex(verb) !== -1) {
+          const cmpBtn = document.createElement('button');
+          cmpBtn.type = 'button';
+          cmpBtn.className = 'compare-btn';
+          cmpBtn.title = 'Compare UK vs US pronunciation';
+          cmpBtn.textContent = 'UK↔US';
+          cmpBtn.addEventListener('click', () => speakCompareUKUS(verb, cmpBtn, card));
+          headerLeft.appendChild(cmpBtn);
+        }
+
+        const headerRight = document.createElement('div');
+        headerRight.className = 'card-header-right';
+
+        const playAllBtn = document.createElement('button');
+        playAllBtn.type = 'button';
+        playAllBtn.className = 'play-all-btn';
+        playAllBtn.innerHTML = `${ICONS.play}<span>Play 3</span>`;
+        playAllBtn.addEventListener('click', () => speakVerbTriplet(verb, card, 450, false));
+
+        const exToggleBtn = document.createElement('button');
+        exToggleBtn.type = 'button';
+        exToggleBtn.className = 'ex-toggle-btn' + (isExOpen ? ' active' : '');
+        exToggleBtn.innerHTML = isExOpen ? `<span>Examples</span>${ICONS.chevUp}` : `<span>Examples</span>${ICONS.chevDown}`;
+        exToggleBtn.setAttribute('aria-expanded', String(isExOpen));
+        exToggleBtn.addEventListener('click', () => {
+          if (state.showExamples) {
+            state.showExamples = false;
+            state.expandedExamples.clear();
+            applyPreferences();
+            renderVerbList();
+            return;
+          }
+          if (state.expandedExamples.has(verb.id)) {
+            state.expandedExamples.delete(verb.id);
+            card.classList.remove('ex-open');
+            exToggleBtn.classList.remove('active');
+            exToggleBtn.innerHTML = `<span>Examples</span>${ICONS.chevDown}`;
+            exToggleBtn.setAttribute('aria-expanded', 'false');
+          } else {
+            state.expandedExamples.add(verb.id);
+            card.classList.add('ex-open');
+            exToggleBtn.classList.add('active');
+            exToggleBtn.innerHTML = `<span>Examples</span>${ICONS.chevUp}`;
+            exToggleBtn.setAttribute('aria-expanded', 'true');
+          }
+        });
+
+        const masterBtn = document.createElement('button');
+        masterBtn.type = 'button';
+        masterBtn.className = 'util-btn master-btn' + (isMastered ? ' mastered' : '');
+        masterBtn.title = isMastered ? 'Marked as mastered' : 'Mark as mastered';
+        masterBtn.setAttribute('aria-label', `Mark ${verb.base} as mastered`);
+        masterBtn.innerHTML = ICONS.check;
+        masterBtn.addEventListener('click', () => {
+          toggleMastered(verb.id);
+          if (state.filter === 'LEARN') {
+            renderVerbList();
+          } else {
+            const nowM = state.mastered.has(verb.id);
+            masterBtn.classList.toggle('mastered', nowM);
+            card.classList.toggle('is-mastered', nowM);
+          }
+        });
+
+        const isStarred = state.starred.has(verb.id);
+        const starBtn = document.createElement('button');
+        starBtn.type = 'button';
+        starBtn.className = 'util-btn star-btn' + (isStarred ? ' starred' : '');
+        starBtn.setAttribute('aria-label', `Bookmark ${verb.base}`);
+        starBtn.innerHTML = isStarred ? ICONS.starFill : ICONS.starOutline;
+        starBtn.addEventListener('click', () => {
+          if (state.starred.has(verb.id)) {
+            state.starred.delete(verb.id);
+          } else {
+            state.starred.add(verb.id);
+          }
+          lsSet(STORE.star, JSON.stringify(Array.from(state.starred)));
+          elChipStar.textContent = `★ Starred (${state.starred.size})`;
+          if (state.filter === 'STAR') {
+            renderVerbList();
+          } else {
+            const now = state.starred.has(verb.id);
+            starBtn.classList.toggle('starred', now);
+            starBtn.innerHTML = now ? ICONS.starFill : ICONS.starOutline;
+          }
+        });
+
+        headerRight.appendChild(playAllBtn);
+        headerRight.appendChild(exToggleBtn);
+        headerRight.appendChild(masterBtn);
+        headerRight.appendChild(starBtn);
+
+        cardHeader.appendChild(headerLeft);
+        cardHeader.appendChild(headerRight);
+        card.appendChild(cardHeader);
+
+        // 2. VERB FORMS ROW
+        const grid = document.createElement('div');
+        grid.className = 'forms-grid';
+
+        const forms = [verb.base, verb.past, verb.pp];
+        forms.forEach((word, idx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'form-btn';
+
+          const revKey = `${verb.id}-${idx}`;
+          const isHidden = state.hideMode && idx > 0 && !state.revealed.has(revKey);
+
+          const renderBtnBody = (hidden) => {
+            if (hidden) {
+              btn.innerHTML = `
+                <span class="form-top-row">
+                  <span class="form-label">${labels[idx]}</span>
+                  <span class="form-spk" aria-hidden="true">${ICONS.speaker}${ICONS.wave}</span>
+                </span>
+                <span class="reveal-pill">Tap to show</span>
+              `;
+            } else {
+              const longCls = isLongWord(word) ? ' long-word' : '';
+              btn.innerHTML = `
+                <span class="form-top-row">
+                  <span class="form-label">${labels[idx]}</span>
+                  <span class="form-spk" aria-hidden="true">${ICONS.speaker}${ICONS.wave}</span>
+                </span>
+                <span class="form-word${longCls}">${formatWordHTML(word)}</span>
+                <span class="form-ipa">${verb[ipaKey][idx]}</span>
+              `;
+            }
+          };
+
+          renderBtnBody(isHidden);
+
+          btn.addEventListener('click', () => {
+            if (state.autoPlay.active) stopAutoPlay();
+            if (state.hideMode && idx > 0 && !state.revealed.has(revKey)) {
+              state.revealed.add(revKey);
+              renderBtnBody(false);
+            }
+            const token = ++state.playToken;
+            speakSmart(getVerbFormTTS(verb, idx), btn, token);
+          });
+
+          grid.appendChild(btn);
+        });
+
+        card.appendChild(grid);
+
+        // 3. SMOOTH ANIMATED COLLAPSIBLE EXAMPLES SECTION
+        const exCollapse = document.createElement('div');
+        exCollapse.className = 'example-collapse';
+        const exCollapseInner = document.createElement('div');
+        exCollapseInner.className = 'example-collapse-inner';
+
+        const exBox = document.createElement('div');
+        exBox.className = 'example-box';
+
+        const exHeader = document.createElement('div');
+        exHeader.className = 'example-header';
+
+        const exTitle = document.createElement('span');
+        exTitle.className = 'example-header-title';
+        exTitle.textContent = 'Examples';
+
+        const playExBtn = document.createElement('button');
+        playExBtn.type = 'button';
+        playExBtn.className = 'play-ex-btn';
+        playExBtn.innerHTML = `${ICONS.play}<span>Play examples</span>`;
+        playExBtn.addEventListener('click', () => speakVerbExamples(verb, card));
+
+        exHeader.appendChild(exTitle);
+        exHeader.appendChild(playExBtn);
+        exBox.appendChild(exHeader);
+
+        const exLabels = ['Present', 'Past', 'Participle'];
+        verb.ex.forEach((sentence, idx) => {
+          const itemBtn = document.createElement('button');
+          itemBtn.type = 'button';
+          itemBtn.className = 'example-item';
+          itemBtn.setAttribute('aria-label', `Listen to ${exLabels[idx]} example`);
+          itemBtn.innerHTML = `
+            <div class="example-item-body">
+              <span class="example-tag">${exLabels[idx]}</span>
+              <p class="example-sentence">${formatExampleHTML(sentence)}</p>
+            </div>
+            <span class="example-spk" aria-hidden="true">${ICONS.speaker}${ICONS.wave}</span>
+          `;
+          itemBtn.addEventListener('click', () => {
+            if (state.autoPlay.active) stopAutoPlay();
+            const token = ++state.playToken;
+            speakSmart(plainExampleText(verb, idx), itemBtn, token);
+          });
+          exBox.appendChild(itemBtn);
+        });
+
+        exCollapseInner.appendChild(exBox);
+        exCollapse.appendChild(exCollapseInner);
+        card.appendChild(exCollapse);
+        frag.appendChild(card);
+      });
+
+      elVerbList.appendChild(frag);
+    }
+
+    /* =====================================================================
+       LISTEN & REPEAT (AUTO-PLAY) SHADOWING MODE
+    ===================================================================== */
+    function startAutoPlay() {
+      const list = getFilteredVerbs();
+      if (!list.length) return;
+      stopSpeech();
+      clearTimeout(state.autoPlay.timer);
+
+      state.autoPlay.active = true;
+      state.autoPlay.paused = false;
+      state.autoPlay.list = list;
+      state.autoPlay.index = 0;
+
+      elApBar.classList.add('visible');
+      elApPause.innerHTML = ICONS.pause;
+      applyPreferences();
+      runAutoPlayStep();
+    }
+
+    function stopAutoPlay() {
+      clearTimeout(state.autoPlay.timer);
+      state.autoPlay.active = false;
+      state.autoPlay.paused = false;
+      stopSpeech();
+      elApBar.classList.remove('visible');
+      elVerbList.querySelectorAll('.verb-card.auto-active').forEach(c => c.classList.remove('auto-active'));
+      applyPreferences();
+    }
+
+    async function runAutoPlayStep() {
+      if (!state.autoPlay.active || state.autoPlay.paused) return;
+      const list = state.autoPlay.list;
+      if (state.autoPlay.index >= list.length) {
+        stopAutoPlay();
+        return;
+      }
+
+      const verb = list[state.autoPlay.index];
+      elApTitle.textContent = `${verb.base} · ${verb.past} · ${verb.pp}`;
+      elApSub.textContent = `${state.autoPlay.index + 1} / ${list.length} · ${state.accent === 'en-GB' ? '🇬🇧 UK' : '🇺🇸 US'} · Listen & repeat`;
+
+      elVerbList.querySelectorAll('.verb-card.auto-active').forEach(c => c.classList.remove('auto-active'));
+      const cardEl = elVerbList.querySelector(`.verb-card[data-id="${verb.id}"]`);
+      if (cardEl) {
+        cardEl.classList.add('auto-active');
+        cardEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+
+      const completed = await speakVerbTriplet(verb, cardEl, 1800, true);
+      if (!completed || !state.autoPlay.active || state.autoPlay.paused) return;
+
+      elApSub.textContent = `${state.autoPlay.index + 1} / ${list.length} · Repeat now...`;
+      state.autoPlay.timer = setTimeout(() => {
+        if (!state.autoPlay.active || state.autoPlay.paused) return;
+        state.autoPlay.index++;
+        runAutoPlayStep();
+      }, 1800);
+    }
+
+    /* =====================================================================
+       QUICK 10-VERB CHALLENGE MODAL
+    ===================================================================== */
+    const quiz = {
+      source: 'ALL',
+      mode: 'CHOICE',
+      questions: [],
+      index: 0,
+      score: 0,
+      answered: false,
+      history: []
+    };
+
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function normalizeInput(str) {
+      return str.trim().toLowerCase().replace(/\s+/g, ' ');
+    }
+
+    function matchesForm(userInput, expected) {
+      const clean = normalizeInput(userInput);
+      if (!clean) return false;
+      const exp = expected.toLowerCase();
+      if (clean === exp) return true;
+      if (exp.includes('/')) {
+        return exp.split('/').map(s => s.trim()).includes(clean);
+      }
+      return false;
+    }
+
+    function buildPairOptions(targetVerb) {
+      const correctKey = `${targetVerb.past}|||${targetVerb.pp}`;
+      const options = [{ past: targetVerb.past, pp: targetVerb.pp, isCorrect: true }];
+      const seen = new Set([correctKey]);
+
+      const others = shuffle(VERBS.filter(v => v.id !== targetVerb.id));
+      for (const v of others) {
+        if (options.length >= 4) break;
+        const key = `${v.past}|||${v.pp}`;
+        if (!seen.has(key)) {
+          seen.add(key);
+          options.push({ past: v.past, pp: v.pp, isCorrect: false });
+        }
+      }
+      return shuffle(options);
+    }
+
+    function syncQuizToggles() {
+      elQsrcAll.classList.toggle('active', quiz.source === 'ALL');
+      elQsrcStar.classList.toggle('active', quiz.source === 'STAR');
+      elQsrcStar.textContent = `★ Starred (${state.starred.size})`;
+      elQsrcStar.style.opacity = state.starred.size >= 3 ? '1' : '0.45';
+      elQmodeChoice.classList.toggle('active', quiz.mode === 'CHOICE');
+      elQmodeType.classList.toggle('active', quiz.mode === 'TYPE');
+      elQmodeHear.classList.toggle('active', quiz.mode === 'HEAR');
+      if (state.bestScore > 0) {
+        elQuizBestBadge.style.display = 'inline-flex';
+        elQuizBestBadge.textContent = `Best: ${state.bestScore}%`;
+      } else {
+        elQuizBestBadge.style.display = 'none';
+      }
+    }
+
+    function startQuiz() {
+      let pool = VERBS;
+      if (quiz.source === 'STAR' && state.starred.size >= 3) {
+        pool = VERBS.filter(v => state.starred.has(v.id));
+      } else {
+        quiz.source = 'ALL';
+      }
+
+      const count = Math.min(10, pool.length);
+      quiz.questions = shuffle(pool).slice(0, count).map(v => ({
+        verb: v,
+        pairOptions: buildPairOptions(v)
+      }));
+      quiz.index = 0;
+      quiz.score = 0;
+      quiz.answered = false;
+      quiz.history = [];
+      syncQuizToggles();
+      renderQuizStep();
+    }
+
+    function renderQuizStep() {
+      const total = quiz.questions.length;
+      if (quiz.index >= total) {
+        renderQuizSummary();
+        return;
+      }
+
+      const q = quiz.questions[quiz.index];
+      const v = q.verb;
+      const pct = Math.round((quiz.index / total) * 100);
+      const isHear = quiz.mode === 'HEAR';
+
+      elQuizBody.innerHTML = `
+        <div class="quiz-meta">
+          <span>Question ${quiz.index + 1} of ${total}</span>
+          <span>Score: ${quiz.score} / ${total}</span>
+        </div>
+        <div class="quiz-progress">
+          <div class="quiz-progress-fill" style="width:${pct}%"></div>
+        </div>
+        <div class="quiz-prompt">
+          <span class="quiz-prompt-label">${isHear ? 'Listen Carefully' : 'Base Verb'}</span>
+          <div id="quiz-base-word" class="quiz-base-word">${isHear ? '• • •' : v.base}</div>
+          <button id="quiz-speak-btn" type="button" class="play-all-btn">${ICONS.speaker}<span>${isHear ? 'Play Verb Audio' : 'Listen'} (${state.accent === 'en-GB' ? 'UK' : 'US'})</span></button>
+        </div>
+        <div id="quiz-area"></div>
+        <div id="quiz-feedback" class="quiz-feedback"></div>
+        <button id="quiz-next-btn" type="button" class="btn-primary-full" style="display:none;">Next Verb →</button>
+      `;
+
+      const speakBtn = document.getElementById('quiz-speak-btn');
+      const playPromptAudio = () => {
+        const token = ++state.playToken;
+        speakSmart(getVerbFormTTS(v, 0), speakBtn, token);
+      };
+      speakBtn.addEventListener('click', playPromptAudio);
+
+      if (isHear) {
+        setTimeout(playPromptAudio, 220);
+      }
+
+      const area = document.getElementById('quiz-area');
+      const feedback = document.getElementById('quiz-feedback');
+      const nextBtn = document.getElementById('quiz-next-btn');
+
+      nextBtn.addEventListener('click', () => {
+        quiz.index++;
+        quiz.answered = false;
+        renderQuizStep();
+      });
+
+      if (quiz.mode === 'CHOICE') {
+        const listDiv = document.createElement('div');
+        listDiv.className = 'choice-list';
+
+        q.pairOptions.forEach(opt => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'choice-btn';
+          btn.innerHTML = `<span>${opt.past}</span><span class="choice-arrow">→</span><span>${opt.pp}</span>`;
+
+          btn.addEventListener('click', () => {
+            if (quiz.answered) return;
+            quiz.answered = true;
+
+            const allBtns = listDiv.querySelectorAll('.choice-btn');
+            allBtns.forEach((b, idx) => {
+              if (q.pairOptions[idx].isCorrect) b.classList.add('correct');
+            });
+
+            if (opt.isCorrect) {
+              quiz.score++;
+              playSfx('ok');
+              feedback.className = 'quiz-feedback visible ok';
+              feedback.textContent = `Correct! ${v.base} → ${v.past} → ${v.pp}`;
+            } else {
+              btn.classList.add('wrong');
+              playSfx('err');
+              feedback.className = 'quiz-feedback visible err';
+              feedback.textContent = `Correct answer: ${v.past} → ${v.pp}`;
+            }
+
+            quiz.history.push({ verb: v, ok: opt.isCorrect });
+            nextBtn.textContent = quiz.index + 1 === total ? 'See Final Score' : 'Next Verb →';
+            nextBtn.style.display = 'flex';
+          });
+
+          listDiv.appendChild(btn);
+        });
+
+        area.appendChild(listDiv);
+      } else {
+        area.innerHTML = `
+          <div class="type-group">
+            ${isHear ? `
+              <div>
+                <label class="type-label" for="qt-base">Base Verb (Heard)</label>
+                <input id="qt-base" class="type-input" type="text" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Type base verb...">
+              </div>
+            ` : ''}
+            <div>
+              <label class="type-label" for="qt-past">Past Simple</label>
+              <input id="qt-past" class="type-input" type="text" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Type past simple...">
+            </div>
+            <div>
+              <label class="type-label" for="qt-pp">Past Participle</label>
+              <input id="qt-pp" class="type-input" type="text" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Type past participle...">
+            </div>
+          </div>
+          <button id="qt-check" type="button" class="btn-primary-full">Check Answer</button>
+        `;
+
+        const inBase = isHear ? document.getElementById('qt-base') : null;
+        const inPast = document.getElementById('qt-past');
+        const inPp = document.getElementById('qt-pp');
+        const checkBtn = document.getElementById('qt-check');
+
+        if (inBase) {
+          inBase.addEventListener('keydown', e => { if (e.key === 'Enter') inPast.focus(); });
+        }
+        inPast.addEventListener('keydown', e => { if (e.key === 'Enter') inPp.focus(); });
+        inPp.addEventListener('keydown', e => { if (e.key === 'Enter') checkBtn.click(); });
+        setTimeout(() => (inBase || inPast).focus(), 50);
+
+        checkBtn.addEventListener('click', () => {
+          if (quiz.answered) return;
+          quiz.answered = true;
+
+          const baseOk = inBase ? matchesForm(inBase.value, v.base) : true;
+          const pastOk = matchesForm(inPast.value, v.past);
+          const ppOk = matchesForm(inPp.value, v.pp);
+          const allOk = baseOk && pastOk && ppOk;
+
+          if (inBase) {
+            inBase.disabled = true;
+            inBase.classList.add(baseOk ? 'correct' : 'wrong');
+            document.getElementById('quiz-base-word').textContent = v.base;
+          }
+          inPast.disabled = true;
+          inPp.disabled = true;
+          inPast.classList.add(pastOk ? 'correct' : 'wrong');
+          inPp.classList.add(ppOk ? 'correct' : 'wrong');
+          checkBtn.style.display = 'none';
+
+          if (allOk) {
+            quiz.score++;
+            playSfx('ok');
+            feedback.className = 'quiz-feedback visible ok';
+            feedback.textContent = `Correct! ${v.base} → ${v.past} → ${v.pp}`;
+          } else {
+            playSfx('err');
+            feedback.className = 'quiz-feedback visible err';
+            feedback.textContent = `Correct answer: ${v.base} → ${v.past} → ${v.pp}`;
+          }
+
+          quiz.history.push({ verb: v, ok: allOk });
+          nextBtn.textContent = quiz.index + 1 === total ? 'See Final Score' : 'Next Verb →';
+          nextBtn.style.display = 'flex';
+        });
+      }
+    }
+
+    function renderQuizSummary() {
+      const total = quiz.questions.length;
+      const pct = Math.round((quiz.score / total) * 100);
+      let isNewBest = false;
+      if (pct > state.bestScore) {
+        state.bestScore = pct;
+        lsSet(STORE.bestScore, String(pct));
+        isNewBest = true;
+        syncQuizToggles();
+      }
+      if (pct >= 70) {
+        playSfx('win');
+        launchConfetti();
+      }
+
+      const praise = pct >= 90
+        ? 'Outstanding work! You really know these verbs.'
+        : pct >= 70
+          ? 'Great job! Keep reviewing the tricky ones.'
+          : 'Good effort! Star the verbs you missed and try again.';
+
+      elQuizBody.innerHTML = `
+        <div class="quiz-prompt">
+          <span class="quiz-prompt-label">${isNewBest ? 'New Personal Best!' : 'Challenge Complete'}</span>
+          <div class="quiz-base-word" style="color:var(--accent-dark);">${quiz.score} / ${total} (${pct}%)</div>
+          <div style="font-size:14px;color:var(--text-secondary);font-weight:600;">${praise}</div>
+        </div>
+        <div class="summary-list">
+          ${quiz.history.map(item => `
+            <div class="summary-item">
+              <span><strong>${item.verb.base}</strong> · ${item.verb.past} · ${item.verb.pp}</span>
+              <span style="font-weight:800;font-size:16px;color:${item.ok ? 'var(--success)' : 'var(--danger)'};">${item.ok ? '✓' : '✕'}</span>
+            </div>
+          `).join('')}
+        </div>
+        <button id="quiz-retry-btn" type="button" class="btn-primary-full">Try Another 10 Verbs</button>
+      `;
+
+      document.getElementById('quiz-retry-btn').addEventListener('click', startQuiz);
+    }
+
+    /* =====================================================================
+       3D FLASHCARD FLIP MODE
+    ===================================================================== */
+    const fc = {
+      pool: 'LEARN',
+      deck: [],
+      index: 0,
+      flipped: false
+    };
+
+    function syncFcToggles() {
+      elFcPoolLearn.classList.toggle('active', fc.pool === 'LEARN');
+      elFcPoolAll.classList.toggle('active', fc.pool === 'ALL');
+      elFcPoolStar.classList.toggle('active', fc.pool === 'STAR');
+      elFcPoolStar.style.opacity = state.starred.size > 0 ? '1' : '0.45';
+    }
+
+    function startFlashcards() {
+      let sourceList = VERBS;
+      if (fc.pool === 'LEARN') {
+        const unmastered = VERBS.filter(v => !state.mastered.has(v.id));
+        sourceList = unmastered.length ? unmastered : VERBS;
+      } else if (fc.pool === 'STAR' && state.starred.size > 0) {
+        sourceList = VERBS.filter(v => state.starred.has(v.id));
+      } else {
+        fc.pool = 'ALL';
+      }
+
+      fc.deck = shuffle(sourceList);
+      fc.index = 0;
+      fc.flipped = false;
+      syncFcToggles();
+      renderFlashcard();
+    }
+
+    function renderFlashcard() {
+      if (fc.index >= fc.deck.length) {
+        playSfx('win');
+        launchConfetti();
+        elFcBody.innerHTML = `
+          <div class="quiz-prompt">
+            <span class="quiz-prompt-label">Deck Complete</span>
+            <div class="quiz-base-word" style="color:var(--accent-dark);">Well Done!</div>
+            <div style="font-size:14px;color:var(--text-secondary);font-weight:600;">You reviewed all ${fc.deck.length} flashcards in this deck.</div>
+          </div>
+          <button id="fc-restart" type="button" class="btn-primary-full">Shuffle &amp; Practice Again</button>
+        `;
+        document.getElementById('fc-restart').addEventListener('click', startFlashcards);
+        return;
+      }
+
+      const v = fc.deck[fc.index];
+      const ipaKey = state.accent === 'en-GB' ? 'uk' : 'us';
+
+      elFcBody.innerHTML = `
+        <div class="quiz-meta">
+          <span>Card ${fc.index + 1} of ${fc.deck.length}</span>
+          <span class="pat-badge pat-${v.pat}">${v.pat}</span>
+        </div>
+        <div class="fc-scene">
+          <div id="fc-card" class="fc-card">
+            <div class="fc-face fc-front">
+              <span class="quiz-prompt-label">Base Verb</span>
+              <div class="quiz-base-word">${v.base}</div>
+              <div style="font-size:13.5px;color:var(--text-secondary);">${v[ipaKey][0]}</div>
+              <button id="fc-play-front" type="button" class="play-all-btn">${ICONS.speaker}<span>Listen</span></button>
+              <span class="fc-tap-hint">Tap card to flip</span>
+            </div>
+            <div class="fc-face fc-back">
+              <div class="fc-forms-row">
+                <div class="fc-form-box">
+                  <span class="fc-lbl">Past Simple</span>
+                  <div class="fc-val">${v.past}</div>
+                  <div class="fc-ipa">${v[ipaKey][1]}</div>
+                </div>
+                <div class="fc-form-box">
+                  <span class="fc-lbl">Past Participle</span>
+                  <div class="fc-val">${v.pp}</div>
+                  <div class="fc-ipa">${v[ipaKey][2]}</div>
+                </div>
+              </div>
+              <button id="fc-play-all" type="button" class="play-all-btn">${ICONS.play}<span>Play All 3</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="fc-actions">
+          <button id="fc-practice" type="button" class="fc-btn-practice">★ Need Practice</button>
+          <button id="fc-gotit" type="button" class="fc-btn-gotit">${ICONS.check}<span>Got It!</span></button>
+        </div>
+      `;
+
+      const cardEl = document.getElementById('fc-card');
+      cardEl.addEventListener('click', (e) => {
+        if (e.target.closest('button')) return;
+        fc.flipped = !fc.flipped;
+        cardEl.classList.toggle('flipped', fc.flipped);
+        playSfx('flip');
+      });
+
+      document.getElementById('fc-play-front').addEventListener('click', (e) => {
+        e.stopPropagation();
+        const token = ++state.playToken;
+        speakSmart(getVerbFormTTS(v, 0), e.currentTarget, token);
+      });
+
+      document.getElementById('fc-play-all').addEventListener('click', (e) => {
+        e.stopPropagation();
+        speakVerbTriplet(v, null, 450, false);
+      });
+
+      document.getElementById('fc-practice').addEventListener('click', () => {
+        state.starred.add(v.id);
+        state.mastered.delete(v.id);
+        lsSet(STORE.star, JSON.stringify(Array.from(state.starred)));
+        lsSet(STORE.mastered, JSON.stringify(Array.from(state.mastered)));
+        applyPreferences();
+        fc.index++;
+        fc.flipped = false;
+        renderFlashcard();
+      });
+
+      document.getElementById('fc-gotit').addEventListener('click', () => {
+        state.mastered.add(v.id);
+        lsSet(STORE.mastered, JSON.stringify(Array.from(state.mastered)));
+        playSfx('ok');
+        applyPreferences();
+        fc.index++;
+        fc.flipped = false;
+        renderFlashcard();
+      });
+    }
+
+    /* =====================================================================
+       SMART AUTO-HIDE STICKY BAR & BACK-TO-TOP BUTTON
+    ===================================================================== */
+    let lastScrollY = window.scrollY;
+    window.addEventListener('scroll', () => {
+      const currY = window.scrollY;
+      elBtnTop.classList.toggle('visible', currY > 360);
+
+      if (document.activeElement === elSearch || currY < 130) {
+        elSticky.classList.remove('nav-hidden');
+      } else if (currY > lastScrollY + 10) {
+        elSticky.classList.add('nav-hidden');
+      } else if (currY < lastScrollY - 10) {
+        elSticky.classList.remove('nav-hidden');
+      }
+      lastScrollY = currY;
+    }, { passive: true });
+
+    elBtnTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    /* =====================================================================
+       EVENT LISTENERS
+    ===================================================================== */
+    elBtnTheme.addEventListener('click', () => {
+      state.theme = state.theme === 'dark' ? 'light' : 'dark';
+      applyPreferences();
+    });
+
+    elBtnTextSize.addEventListener('click', () => {
+      state.largeText = !state.largeText;
+      applyPreferences();
+    });
+
+    elBtnUk.addEventListener('click', () => {
+      if (state.accent === 'en-GB') return;
+      state.accent = 'en-GB';
+      applyPreferences();
+      renderVerbList();
+    });
+
+    elBtnUs.addEventListener('click', () => {
+      if (state.accent === 'en-US') return;
+      state.accent = 'en-US';
+      applyPreferences();
+      renderVerbList();
+    });
+
+    elBtnSpeed.addEventListener('click', () => {
+      state.speed = state.speed === 1.0 ? 0.75 : 1.0;
+      applyPreferences();
+    });
+
+    elBtnExamples.addEventListener('click', () => {
+      state.showExamples = !state.showExamples;
+      if (!state.showExamples) {
+        state.expandedExamples.clear();
+      }
+      applyPreferences();
+      renderVerbList();
+    });
+
+    elBtnIpa.addEventListener('click', () => {
+      state.showIPA = !state.showIPA;
+      applyPreferences();
+    });
+
+    elBtnHide.addEventListener('click', () => {
+      state.hideMode = !state.hideMode;
+      if (!state.hideMode) {
+        state.revealed.clear();
+      }
+      applyPreferences();
+      renderVerbList();
+    });
+
+    elBtnHideReset.addEventListener('click', () => {
+      state.revealed.clear();
+      renderVerbList();
+    });
+
+    elSearch.addEventListener('input', (e) => {
+      state.search = e.target.value;
+      elSearchClear.classList.toggle('visible', state.search.length > 0);
+      renderVerbList();
+    });
+
+    elSearchClear.addEventListener('click', () => {
+      state.search = '';
+      elSearch.value = '';
+      elSearchClear.classList.remove('visible');
+      elSearch.focus();
+      renderVerbList();
+    });
+
+    elToolsStrip.addEventListener('click', (e) => {
+      const chip = e.target.closest('.tool-chip[data-filter]');
+      if (!chip) return;
+      if (state.autoPlay.active) stopAutoPlay();
+      state.filter = chip.dataset.filter;
+      applyPreferences();
+      renderVerbList();
+    });
+
+    elBtnAuto.addEventListener('click', () => {
+      if (state.autoPlay.active) stopAutoPlay();
+      else startAutoPlay();
+    });
+
+    elApStop.addEventListener('click', stopAutoPlay);
+
+    elApPause.addEventListener('click', () => {
+      if (!state.autoPlay.active) return;
+      state.autoPlay.paused = !state.autoPlay.paused;
+      elApPause.innerHTML = state.autoPlay.paused ? ICONS.play : ICONS.pause;
+      if (state.autoPlay.paused) {
+        clearTimeout(state.autoPlay.timer);
+        stopSpeech();
+        elApSub.textContent = 'Paused';
+      } else {
+        runAutoPlayStep();
+      }
+    });
+
+    elApNext.addEventListener('click', () => {
+      if (!state.autoPlay.active) return;
+      clearTimeout(state.autoPlay.timer);
+      stopSpeech();
+      state.autoPlay.index = Math.min(state.autoPlay.list.length - 1, state.autoPlay.index + 1);
+      state.autoPlay.paused = false;
+      elApPause.innerHTML = ICONS.pause;
+      runAutoPlayStep();
+    });
+
+    elBtnFlashcards.addEventListener('click', () => {
+      if (state.autoPlay.active) stopAutoPlay();
+      elFcModal.classList.add('open');
+      startFlashcards();
+    });
+
+    elFcClose.addEventListener('click', () => {
+      elFcModal.classList.remove('open');
+      stopSpeech();
+      renderVerbList();
+    });
+
+    elFcModal.addEventListener('click', (e) => {
+      if (e.target === elFcModal) {
+        elFcModal.classList.remove('open');
+        stopSpeech();
+        renderVerbList();
+      }
+    });
+
+    elFcPoolLearn.addEventListener('click', () => { fc.pool = 'LEARN'; startFlashcards(); });
+    elFcPoolAll.addEventListener('click', () => { fc.pool = 'ALL'; startFlashcards(); });
+    elFcPoolStar.addEventListener('click', () => {
+      if (state.starred.size === 0) return;
+      fc.pool = 'STAR';
+      startFlashcards();
+    });
+
+    elBtnQuiz.addEventListener('click', () => {
+      if (state.autoPlay.active) stopAutoPlay();
+      elQuizModal.classList.add('open');
+      startQuiz();
+    });
+
+    elQuizClose.addEventListener('click', () => {
+      elQuizModal.classList.remove('open');
+      stopSpeech();
+    });
+
+    elQuizModal.addEventListener('click', (e) => {
+      if (e.target === elQuizModal) {
+        elQuizModal.classList.remove('open');
+        stopSpeech();
+      }
+    });
+
+    elQsrcAll.addEventListener('click', () => {
+      quiz.source = 'ALL';
+      startQuiz();
+    });
+
+    elQsrcStar.addEventListener('click', () => {
+      if (state.starred.size < 3) return;
+      quiz.source = 'STAR';
+      startQuiz();
+    });
+
+    elQmodeChoice.addEventListener('click', () => {
+      if (quiz.mode === 'CHOICE') return;
+      quiz.mode = 'CHOICE';
+      startQuiz();
+    });
+
+    elQmodeType.addEventListener('click', () => {
+      if (quiz.mode === 'TYPE') return;
+      quiz.mode = 'TYPE';
+      startQuiz();
+    });
+
+    elQmodeHear.addEventListener('click', () => {
+      if (quiz.mode === 'HEAR') return;
+      quiz.mode = 'HEAR';
+      startQuiz();
+    });
+
+    /* =====================================================================
+       INITIALIZE APP
+    ===================================================================== */
+    initDailyStreak();
+    applyPreferences();
+    renderVerbList();
+  </script>
+</body>
+</html>
