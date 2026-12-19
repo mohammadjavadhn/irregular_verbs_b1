@@ -1,49 +1,34 @@
-# Speakout B1 Irregular Verbs Quiz
+# 📝 Classroom Verb Quiz — Speakout 3rd Edition B1 (77 Verbs)
 
-A proctored, offline-ready, single-file HTML5 irregular verbs exam built specifically for **Speakout 3rd Edition B1** (Student's Book, p. 174). Designed to prevent mobile keyboard suggestions and tab-switching during classroom or remote assessments.
+**Created by Teacher Hassani-Nejad**
 
-**Designed & Authored by Teacher Hassani-Nejad**
+An interactive, security-hardened **Classroom Typing Quiz** built for **Speakout 3rd Edition B1** students. It displays each base verb and asks students to write both the **Past Simple** and **Past Participle** from memory—perfect for warm-ups, timed class drills, or projector-led review.
 
----
-
-## Key Features
-
-- **Exact 77-Verb Speakout B1 Table:** Covers every irregular verb from *Speakout 3rd Edition B1* (`be` through `write`), accepting valid slash variants (`burnt/burned`, `earned/earnt`, `learned/learnt`, `spilled/spilt`) and `was`/`were` for `be`.
-- **20-Second Per-Verb Timer:** Automatically submits each verb when time expires.
-- **Zero-Suggestion Built-in QWERTY Keyboard:** Uses custom focusable answer fields and an on-screen Wordle-style keyboard so Android/iOS predictive text, autocorrect, and swipe-typing never appear. Desktop users can type normally with a physical keyboard (`Tab` to switch fields, `Enter` to submit).
-- **Multi-Layer Anti-Cheat Proctoring:**
-  - Fullscreen lock (with graceful fallback on unsupported mobile browsers).
-  - Tab/app-switch and focus-loss detection with a live **Away-Time Stopwatch**.
-  - Split-screen and Developer Tools viewport monitoring.
-  - Dynamic diagonal student watermark & privacy blur shield.
-  - 2-strike automatic exam termination.
-  - Persistent dual-storage (`localStorage` + `IndexedDB`) attempt counter.
-  - **Strict Exam Mode** enabled by default (hides answer keys during and after the quiz).
-- **SHA-256 Verification Receipt & Telegram Sharing:** Generates a high-DPI PNG result card stamped with a deterministic `#HN-XXXXXX` verification code, `VERIFIED CLEAN` / `FLAGGED` integrity badge, attempt number, warnings, away time, and average speed—ready for one-tap Telegram submission.
+> **Live App:** [Open Classroom Verb Quiz B1 →](https://YOUR-USERNAME.github.io/irregular-verbs-b1-quiz/)  
+> *(Replace `YOUR-USERNAME` with your GitHub username after enabling GitHub Pages)*
 
 ---
 
-## Teacher Configuration
+## ✨ Key Features
 
-Open `speakout-b1-irregular-verbs-quiz.html` and edit the `TEACHER_CONFIG` block near the top of the `<script>` tag to customize:
-
-- `classPin`: Set a session PIN (e.g., `"B12026"`) to lock quiz access until class begins.
-- `strictExamMode`: Set to `true` for graded exams or `false` for practice mode with answer review.
-- `secondsPerVerb`: Default is `20`.
-- `maxWarnings`: Default is `2`.
-- `googleSheetsWebhookUrl`: Optional Google Apps Script Web App URL for silent auto-logging.
-- `telegramBotToken` & `telegramChatId`: Optional Telegram Bot credentials for automatic teacher alerts.
-
----
-
-## Deployment on GitHub Pages
-
-1. Upload `speakout-b1-irregular-verbs-quiz.html` to your repository (rename to `index.html` for a clean root URL).
-2. Enable **GitHub Pages** under **Settings → Pages** (`main` branch, `/ (root)`).
-3. Share the live link with your students.
+* **Focused Classroom Typing Flow:** Students type **1. Past Simple** and **2. Past Participle** for each verb. Pressing `Enter` moves smoothly from **Past Simple → Past Participle → Check Answer → Next Verb**.
+* **Flexible Round Sizes (`10 Verbs` · `20 Verbs` · `All 77`):** Run a quick 10-verb warm-up, a 20-verb quiz, or drill the entire 77-verb B1 list.
+* **Starred Review Pool (`★ Starred`):** Bookmark missed verbs on the summary screen and immediately re-test only the tricky ones.
+* **British (`🇬🇧 UK`) & American (`🇺🇸 US`) Audio:** Tap **Listen** to hear clear pronunciation, with a **`1.0x / 0.75x`** speed toggle.
+* **Accepts Both Standard Variants:** Automatically recognizes slash forms such as `burnt/burned`, `earned/earnt`, `learned/learnt`, and `spilled/spilt` (plus `was/were` for *be*).
+* **Detailed Mistake Review:** End-of-round summaries show the correct answer alongside what was written (`Written: ...`).
+* **Projector-Friendly (`A / A+`) & Dark Mode:** Large text toggle makes it easy to read on a classroom screen or projector, day or night.
+* **Progress Tracking:** Saves daily practice streaks, mastered verbs (`0 / 77`), and personal best scores locally in the browser (`localStorage`).
+* **100% Offline-Ready & Security Hardened:** Single self-contained HTML file with zero external dependencies, strict DOM safety (`textContent`, no `innerHTML`), paste blocking on spelling inputs, and cryptographic randomization.
 
 ---
 
-## License
+## 🏫 Quick Classroom Tips
 
-Created for educational and classroom use by **Teacher Hassani-Nejad**.
+* **Projector / Whole-Class Drill:** Tap **`A+`** in the top-right corner to enlarge the verb and input fields for students at the back of the room.
+* **Individual Student Practice:** Share the GitHub Pages link—students can open it on any phone, tablet, or computer and tap **Add to Home Screen** to save it like an app.
+
+---
+
+*Happy practicing — 5 minutes a day makes all the difference!*  
+**— Teacher Hassani-Nejad**
